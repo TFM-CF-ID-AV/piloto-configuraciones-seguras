@@ -84,6 +84,12 @@ Los formularios `validacion_catalogo/formulario_codificador_{1,2}.xlsx` se relle
 `python -m validacion_catalogo.calcular_kappa` genera `matriz_doble_codificacion.csv` y `resultado_kappa.json`;
 si falta alguna respuesta, el script se detiene sin calcular nada.
 
+## Verificación de citas de la memoria
+
+`python herramientas/verificar_citas.py memoria.docx` comprueba en ambos sentidos que cada referencia de la lista
+se cita en el texto y que cada cita tiene entrada en la lista. No forma parte de `reproducir.py` porque trabaja
+sobre el documento de la memoria, no sobre los resultados.
+
 ## Uso de inteligencia artificial
 
 El código de este repositorio se reconstruyó el 2 de diciembre de 2026 con asistencia de Claude (Anthropic),
