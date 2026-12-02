@@ -1,0 +1,41 @@
+id,plataforma,familia,parametro,valor_esperado,tipo_predicado,valor_referencia,valor_estricto,valor_no_conforme,nist_sp800_53,nist_csf_2_0,iso_iec_27001_2022,resolucion_sb_2021_2126,severidad_preliminar,remediable,mecanismos_fp,no_aplica_rol,metodo_comprobacion,fuente_alternativa,depende_servicio,ccss_av,ccss_ac,ccss_au,ccss_c,ccss_i,ccss_a
+W01,Windows Server 2022,Cuentas,Longitud minima de la contrasena,Al menos 14 caracteres,min,14,16,8,IA-5,PR.PS-01,8.9,Art. 26,Media,No,LAE,,secedit /export (MinimumPasswordLength),GPO de dominio,No,N,M,N,P,P,N
+W02,Windows Server 2022,Cuentas,Requisitos de complejidad de la contrasena,Habilitado,igual,Habilitado,,Deshabilitado,IA-5,PR.PS-01,8.9,Art. 26,Media,No,LA,,secedit /export (PasswordComplexity),GPO de dominio,No,N,M,N,P,P,N
+W03,Windows Server 2022,Cuentas,Vigencia maxima de la contrasena,Entre 1 y 365 dias,rango:1:365,365,90,0,IA-5,PR.PS-01,8.9,Art. 26,Baja,No,LAE,,secedit /export (MaximumPasswordAge),GPO de dominio,No,N,H,N,P,N,N
+W04,Windows Server 2022,Bloqueo,Umbral de bloqueo de cuenta,Entre 1 y 5 intentos,rango:1:5,5,3,0,AC-7,PR.PS-01,8.9,Art. 26,Media,Si,LAE,,secedit /export (LockoutBadCount),GPO de dominio,No,N,M,N,P,P,N
+W05,Windows Server 2022,Bloqueo,Duracion del bloqueo de cuenta,Al menos 15 minutos,min,15,30,5,AC-7,PR.PS-01,8.9,Art. 26,Baja,No,LAE,,secedit /export (LockoutDuration),GPO de dominio,No,N,H,N,P,N,N
+W06,Windows Server 2022,Cuentas,Cuenta de invitado,Deshabilitada,igual,Deshabilitada,,Habilitada,AC-2,PR.PS-01,8.9,Art. 26,Alta,No,L,,Get-LocalUser Guest,,No,N,L,N,P,P,N
+W07,Windows Server 2022,Servicios,Protocolo SMBv1 en el servidor,Deshabilitado,igual,Deshabilitado,,Habilitado,CM-7,PR.PS-01,8.9,Art. 26,Critica,No,L,,Get-SmbServerConfiguration,,No,N,L,N,C,C,C
+W08,Windows Server 2022,Comunicaciones,Firma digital de las comunicaciones del servidor SMB (siempre),Habilitada,igual,Habilitada,,Deshabilitada,SC-8,PR.PS-01,8.9,Art. 26,Alta,No,L,,Registro LanmanServer RequireSecuritySignature,,No,A,M,N,P,P,N
+W09,Windows Server 2022,Autenticacion,Autenticacion a nivel de red para RDP,Requerida,igual,Requerida,,No requerida,IA-2,PR.PS-01,8.9,Art. 26,Alta,No,L,,Registro RDP-Tcp UserAuthentication,,No,N,M,N,P,P,P
+W10,Windows Server 2022,Autenticacion,Nivel de autenticacion de LAN Manager,"Solo NTLMv2, rechazar LM y NTLM",min,5,,2,IA-2,PR.PS-01,8.9,Art. 26,Alta,No,L,,Registro Lsa LmCompatibilityLevel,,No,N,M,N,P,P,N
+W11,Windows Server 2022,Autenticacion,No almacenar el valor hash de LAN Manager,Habilitado,igual,Habilitado,,Deshabilitado,IA-5,PR.PS-01,8.9,Art. 26,Alta,No,L,,Registro Lsa NoLMHash,,No,N,M,N,P,P,N
+W12,Windows Server 2022,Acceso anonimo,Enumeracion anonima de cuentas SAM,No permitida,igual,No permitida,,Permitida,AC-3,PR.PS-01,8.9,Art. 26,Media,No,L,,Registro Lsa RestrictAnonymousSAM,,No,N,L,N,P,N,N
+W13,Windows Server 2022,Auditoria,Auditoria de inicio de sesion (Logon),Exito y error,igual,Exito y error,,Sin auditoria,AU-2,PR.PS-01,8.9,Art. 26,Media,Si,LA,,auditpol /get /subcategory:Logon,GPO de dominio,No,L,M,S,N,P,N
+W14,Windows Server 2022,Auditoria,Auditoria de cambios en la directiva de auditoria,Exito,igual,Exito,,Sin auditoria,AU-2,PR.PS-01,8.9,Art. 26,Media,No,L,,auditpol /get /subcategory:Audit Policy Change,,No,L,M,S,N,P,N
+W15,Windows Server 2022,Auditoria,Auditoria de administracion de cuentas de usuario,Exito y error,igual,Exito y error,,Sin auditoria,AU-2,PR.PS-01,8.9,Art. 26,Media,No,L,,auditpol /get /subcategory:User Account Management,,No,L,M,S,N,P,N
+W16,Windows Server 2022,Registro de eventos,Tamano maximo del registro de seguridad,Al menos 196 608 KB,min,196608,1048576,20480,AU-4,PR.PS-01,8.9,Art. 26,Baja,Si,LAE,,Get-WinEvent -ListLog Security,GPO de dominio,No,L,H,S,N,P,N
+W17,Windows Server 2022,Cortafuegos,"Firewall de Windows Defender, perfil de dominio",Activado,igual,Activado,,Desactivado,SC-7,PR.PS-01,8.9,Art. 26,Alta,No,LT,,Get-NetFirewallProfile -Name Domain,,Si,N,L,N,P,P,N
+W18,Windows Server 2022,Servicios,Servicio de cola de impresion en servidores sin funcion de impresion,Deshabilitado,igual,Deshabilitado,,Habilitado,CM-7,PR.PS-01,8.9,Art. 26,Media,No,LTN,impresion,Get-Service Spooler,,Si,N,M,S,P,P,N
+W19,Windows Server 2022,Cuentas,Cuenta de administrador integrada,Renombrada,igual,Renombrada,,Administrator,AC-2,PR.PS-01,8.9,Art. 26,Baja,No,L,,Get-LocalUser (SID -500),,No,N,H,N,P,N,N
+W20,Windows Server 2022,Medios extraibles,Reproduccion automatica en todas las unidades,Desactivada,igual,Desactivada,,Activada,CM-7,PR.PS-01,8.9,Art. 26,Baja,Si,LA,,Registro Explorer NoDriveTypeAutoRun,GPO de dominio,No,L,H,S,P,P,N
+L01,RHEL 9,SSH,Inicio de sesion de root por SSH,PermitRootLogin no,igual,no,,yes,AC-6,PR.PS-01,8.9,Art. 26,Alta,No,LA,,sshd -T | grep permitrootlogin,sshd_config.d,No,N,L,N,P,P,N
+L02,RHEL 9,SSH,Contrasenas vacias en SSH,PermitEmptyPasswords no,igual,no,,yes,IA-5,PR.PS-01,8.9,Art. 26,Critica,No,LA,,sshd -T | grep permitemptypasswords,sshd_config.d,No,N,L,N,C,C,C
+L03,RHEL 9,SSH,Intentos maximos de autenticacion,MaxAuthTries de 4 o menos,max,4,3,10,AC-7,PR.PS-01,8.9,Art. 26,Media,Si,LAE,,sshd -T | grep maxauthtries,sshd_config.d,No,N,M,N,P,P,N
+L04,RHEL 9,SSH,Desconexion de sesiones inactivas,ClientAliveInterval > 0 y ClientAliveCountMax <= 3,igual,activo,,inactivo,AC-12,PR.PS-01,8.9,Art. 26,Baja,No,LA,,sshd -T | grep clientalive,sshd_config.d,No,N,H,S,P,N,N
+L05,RHEL 9,SSH,Nivel de registro de SSH,LogLevel INFO o VERBOSE,igual,INFO,,QUIET,AU-2,PR.PS-01,8.9,Art. 26,Baja,No,LA,,sshd -T | grep loglevel,sshd_config.d,No,L,H,S,N,P,N
+L06,RHEL 9,Cuentas,Longitud minima de la contrasena,minlen de 14 o mas,min,14,16,8,IA-5,PR.PS-01,8.9,Art. 26,Media,No,LAE,,"grep minlen /etc/security/pwquality.conf{,.d/*}",pwquality.conf.d,No,N,M,N,P,P,N
+L07,RHEL 9,Cuentas,Vigencia maxima de la contrasena,PASS_MAX_DAYS de 365 o menos,max,365,90,99999,IA-5,PR.PS-01,8.9,Art. 26,Baja,Si,LE,,grep PASS_MAX_DAYS /etc/login.defs,,No,N,H,N,P,N,N
+L08,RHEL 9,Cuentas,Bloqueo por intentos fallidos,deny de 5 o menos en faillock,max,5,3,10,AC-7,PR.PS-01,8.9,Art. 26,Media,No,LE,,grep deny /etc/security/faillock.conf,,No,N,M,N,P,P,N
+L09,RHEL 9,Control de acceso obligatorio,SELinux,Modo enforcing,igual,enforcing,,permissive,AC-3,PR.PS-01,8.9,Art. 26,Alta,No,LT,,getenforce,,Si,N,M,N,P,P,P
+L10,RHEL 9,Cortafuegos,Cortafuegos firewalld,Habilitado y en ejecucion,igual,activo,,inactivo,SC-7,PR.PS-01,8.9,Art. 26,Alta,No,LT,,systemctl is-enabled/is-active firewalld,,Si,N,L,N,P,P,N
+L11,RHEL 9,Auditoria,Servicio auditd,Habilitado y en ejecucion,igual,activo,,inactivo,AU-12,PR.PS-01,8.9,Art. 26,Alta,No,LT,,systemctl is-enabled/is-active auditd,,Si,L,M,S,N,C,N
+L12,RHEL 9,Auditoria,Reglas de auditoria sobre /etc/passwd y /etc/shadow,Presentes (escritura y atributos),igual,presentes,,ausentes,AU-2,PR.PS-01,8.9,Art. 26,Media,No,L,,auditctl -l,,No,L,M,S,N,P,N
+L13,RHEL 9,Permisos de ficheros,Permisos de /etc/shadow,0000 y propietario root,igual,0000 root,,0644 root,AC-3,PR.PS-01,8.9,Art. 26,Media,No,L,,stat -c '%a %U' /etc/shadow,,No,L,L,S,P,P,N
+L14,RHEL 9,Red,Reenvio de paquetes IPv4,net.ipv4.ip_forward = 0,igual,0,,1,SC-7,PR.PS-01,8.9,Art. 26,Media,Si,LAN,pasarela,sysctl net.ipv4.ip_forward,sysctl.d,No,N,M,N,P,P,N
+L15,RHEL 9,Red,Aceptacion de redirecciones ICMP,net.ipv4.conf.all.accept_redirects = 0,igual,0,,1,SC-7,PR.PS-01,8.9,Art. 26,Baja,No,LA,,sysctl net.ipv4.conf.all.accept_redirects,sysctl.d,No,A,H,N,N,P,N
+L16,RHEL 9,Servicios,Paquete telnet-server,No instalado,igual,no instalado,,instalado,CM-7,PR.PS-01,8.9,Art. 26,Critica,No,L,,rpm -q telnet-server,,No,N,L,N,C,C,P
+L17,RHEL 9,Servicios,Servicio avahi-daemon,Deshabilitado,igual,deshabilitado,,habilitado,CM-7,PR.PS-01,8.9,Art. 26,Baja,No,LT,,systemctl is-enabled avahi-daemon,,Si,A,H,N,P,N,N
+L18,RHEL 9,Sistema de ficheros,Opciones de montaje de /tmp,"nodev, nosuid y noexec",igual,"nodev,nosuid,noexec",,defaults,CM-6,PR.PS-01,8.9,Art. 26,Baja,No,L,,findmnt -no OPTIONS /tmp,,No,L,M,S,N,P,N
+L19,RHEL 9,Criptografia,Politica criptografica del sistema,Distinta de LEGACY,distinto:LEGACY,DEFAULT,,LEGACY,SC-13,PR.PS-01,8.9,Art. 26,Alta,No,L,,update-crypto-policies --show,,No,N,M,N,P,P,N
+L20,RHEL 9,Gestion de paquetes,Verificacion de firmas GPG en dnf,gpgcheck = 1,igual,1,,0,SI-7,PR.PS-01,8.9,Art. 26,Media,Si,L,,grep gpgcheck /etc/dnf/dnf.conf,,No,N,M,S,P,C,N

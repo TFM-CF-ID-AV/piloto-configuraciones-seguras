@@ -1,0 +1,401 @@
+servidor,plataforma,rol,criticidad,expuesto
+W000,W,aplicacion,alta,False
+W001,W,aplicacion,baja,False
+W002,W,base de datos,baja,False
+W003,W,aplicacion,media,False
+W004,W,ficheros,media,False
+W005,W,aplicacion,alta,False
+W006,W,gestion,media,False
+W007,W,web,media,False
+W008,W,aplicacion,media,False
+W009,W,base de datos,baja,False
+W010,W,base de datos,alta,False
+W011,W,web,media,True
+W012,W,gestion,baja,False
+W013,W,web,alta,True
+W014,W,aplicacion,alta,False
+W015,W,aplicacion,baja,False
+W016,W,base de datos,media,False
+W017,W,aplicacion,baja,False
+W018,W,gestion,media,False
+W019,W,base de datos,alta,False
+W020,W,aplicacion,baja,False
+W021,W,base de datos,media,False
+W022,W,web,alta,True
+W023,W,ficheros,media,False
+W024,W,aplicacion,media,False
+W025,W,ficheros,media,False
+W026,W,gestion,baja,False
+W027,W,web,alta,True
+W028,W,aplicacion,media,False
+W029,W,ficheros,media,False
+W030,W,aplicacion,alta,False
+W031,W,web,media,True
+W032,W,web,media,False
+W033,W,ficheros,media,False
+W034,W,impresion,media,False
+W035,W,gestion,media,False
+W036,W,web,media,False
+W037,W,gestion,media,False
+W038,W,web,media,False
+W039,W,base de datos,media,False
+W040,W,gestion,baja,False
+W041,W,web,media,False
+W042,W,aplicacion,alta,False
+W043,W,controlador de dominio,alta,False
+W044,W,controlador de dominio,baja,False
+W045,W,web,alta,True
+W046,W,aplicacion,baja,False
+W047,W,controlador de dominio,alta,False
+W048,W,ficheros,baja,False
+W049,W,web,baja,True
+W050,W,aplicacion,media,False
+W051,W,web,media,False
+W052,W,base de datos,alta,False
+W053,W,aplicacion,baja,False
+W054,W,ficheros,alta,False
+W055,W,ficheros,alta,False
+W056,W,aplicacion,media,False
+W057,W,web,baja,True
+W058,W,aplicacion,baja,False
+W059,W,aplicacion,alta,True
+W060,W,aplicacion,baja,False
+W061,W,gestion,media,False
+W062,W,base de datos,alta,False
+W063,W,base de datos,media,False
+W064,W,web,media,True
+W065,W,base de datos,alta,True
+W066,W,aplicacion,alta,False
+W067,W,web,baja,True
+W068,W,aplicacion,baja,False
+W069,W,web,media,True
+W070,W,aplicacion,baja,False
+W071,W,ficheros,media,False
+W072,W,aplicacion,alta,False
+W073,W,impresion,alta,True
+W074,W,ficheros,alta,False
+W075,W,aplicacion,media,False
+W076,W,impresion,media,False
+W077,W,base de datos,alta,False
+W078,W,web,media,True
+W079,W,base de datos,alta,False
+W080,W,web,media,True
+W081,W,base de datos,media,False
+W082,W,web,alta,False
+W083,W,web,media,False
+W084,W,web,media,True
+W085,W,aplicacion,baja,False
+W086,W,aplicacion,media,False
+W087,W,aplicacion,baja,False
+W088,W,aplicacion,baja,False
+W089,W,ficheros,baja,False
+W090,W,web,media,True
+W091,W,web,media,False
+W092,W,aplicacion,baja,False
+W093,W,aplicacion,media,True
+W094,W,base de datos,media,False
+W095,W,aplicacion,alta,False
+W096,W,gestion,media,False
+W097,W,aplicacion,media,False
+W098,W,aplicacion,media,False
+W099,W,controlador de dominio,media,False
+W100,W,impresion,media,False
+W101,W,aplicacion,media,False
+W102,W,ficheros,baja,False
+W103,W,ficheros,media,False
+W104,W,gestion,alta,False
+W105,W,base de datos,baja,False
+W106,W,gestion,media,False
+W107,W,web,media,True
+W108,W,impresion,media,False
+W109,W,base de datos,media,False
+W110,W,aplicacion,alta,False
+W111,W,gestion,media,False
+W112,W,web,media,True
+W113,W,controlador de dominio,baja,False
+W114,W,aplicacion,alta,False
+W115,W,aplicacion,baja,False
+W116,W,base de datos,alta,False
+W117,W,aplicacion,baja,False
+W118,W,base de datos,alta,False
+W119,W,ficheros,alta,False
+W120,W,controlador de dominio,alta,False
+W121,W,aplicacion,media,False
+W122,W,aplicacion,media,False
+W123,W,ficheros,media,False
+W124,W,base de datos,alta,False
+W125,W,impresion,baja,False
+W126,W,gestion,media,False
+W127,W,web,media,True
+W128,W,base de datos,alta,False
+W129,W,aplicacion,media,False
+W130,W,aplicacion,alta,False
+W131,W,aplicacion,baja,False
+W132,W,impresion,media,False
+W133,W,aplicacion,media,False
+W134,W,aplicacion,media,False
+W135,W,web,baja,False
+W136,W,controlador de dominio,alta,False
+W137,W,ficheros,alta,False
+W138,W,gestion,alta,False
+W139,W,base de datos,alta,False
+W140,W,web,baja,True
+W141,W,aplicacion,baja,False
+W142,W,aplicacion,media,False
+W143,W,aplicacion,media,False
+W144,W,web,alta,True
+W145,W,ficheros,baja,False
+W146,W,ficheros,alta,False
+W147,W,web,media,True
+W148,W,impresion,media,False
+W149,W,aplicacion,baja,False
+W150,W,base de datos,baja,False
+W151,W,aplicacion,media,False
+W152,W,aplicacion,alta,False
+W153,W,web,media,False
+W154,W,aplicacion,baja,False
+W155,W,aplicacion,media,False
+W156,W,ficheros,media,False
+W157,W,aplicacion,alta,False
+W158,W,ficheros,media,False
+W159,W,aplicacion,media,False
+W160,W,impresion,media,False
+W161,W,aplicacion,media,False
+W162,W,ficheros,media,False
+W163,W,aplicacion,baja,False
+W164,W,aplicacion,baja,False
+W165,W,aplicacion,media,False
+W166,W,base de datos,baja,False
+W167,W,ficheros,alta,False
+W168,W,impresion,media,False
+W169,W,web,baja,False
+W170,W,aplicacion,media,False
+W171,W,base de datos,alta,True
+W172,W,ficheros,alta,False
+W173,W,controlador de dominio,alta,False
+W174,W,ficheros,media,False
+W175,W,ficheros,alta,False
+W176,W,aplicacion,media,False
+W177,W,ficheros,baja,False
+W178,W,controlador de dominio,alta,False
+W179,W,aplicacion,media,False
+W180,W,ficheros,media,False
+W181,W,aplicacion,media,True
+W182,W,impresion,media,False
+W183,W,base de datos,media,False
+W184,W,aplicacion,alta,False
+W185,W,ficheros,baja,False
+W186,W,impresion,media,False
+W187,W,aplicacion,media,False
+W188,W,web,media,True
+W189,W,base de datos,alta,False
+W190,W,ficheros,media,True
+W191,W,web,baja,False
+W192,W,aplicacion,media,False
+W193,W,web,baja,False
+W194,W,impresion,media,False
+W195,W,web,media,True
+W196,W,web,media,False
+W197,W,aplicacion,media,False
+W198,W,gestion,baja,False
+W199,W,ficheros,alta,False
+W200,W,aplicacion,media,False
+W201,W,gestion,baja,False
+W202,W,aplicacion,alta,False
+W203,W,web,media,True
+W204,W,aplicacion,media,False
+W205,W,aplicacion,baja,False
+W206,W,aplicacion,media,False
+W207,W,base de datos,media,False
+W208,W,web,media,False
+W209,W,aplicacion,alta,False
+W210,W,aplicacion,media,False
+W211,W,aplicacion,baja,False
+W212,W,gestion,media,False
+W213,W,web,media,False
+W214,W,web,alta,True
+W215,W,web,baja,False
+W216,W,impresion,media,False
+W217,W,ficheros,media,False
+W218,W,aplicacion,media,False
+W219,W,ficheros,baja,False
+W220,W,aplicacion,alta,False
+W221,W,aplicacion,media,False
+W222,W,base de datos,media,False
+W223,W,aplicacion,media,False
+W224,W,controlador de dominio,alta,False
+W225,W,web,alta,True
+W226,W,aplicacion,alta,False
+W227,W,base de datos,alta,False
+W228,W,controlador de dominio,alta,False
+W229,W,aplicacion,baja,False
+W230,W,base de datos,alta,False
+W231,W,aplicacion,media,False
+W232,W,aplicacion,media,False
+W233,W,gestion,baja,False
+W234,W,base de datos,alta,False
+W235,W,impresion,alta,False
+W236,W,base de datos,alta,False
+W237,W,base de datos,alta,False
+W238,W,aplicacion,alta,False
+W239,W,web,alta,True
+L000,L,gestion,baja,False
+L001,L,aplicacion,baja,False
+L002,L,web,baja,True
+L003,L,gestion,alta,False
+L004,L,web,media,True
+L005,L,gestion,baja,False
+L006,L,gestion,media,False
+L007,L,aplicacion,media,False
+L008,L,gestion,alta,False
+L009,L,web,baja,True
+L010,L,aplicacion,media,False
+L011,L,web,baja,True
+L012,L,gestion,media,False
+L013,L,web,baja,False
+L014,L,gestion,baja,False
+L015,L,aplicacion,media,False
+L016,L,web,alta,True
+L017,L,base de datos,media,False
+L018,L,web,baja,False
+L019,L,aplicacion,alta,False
+L020,L,aplicacion,media,False
+L021,L,aplicacion,alta,False
+L022,L,base de datos,media,False
+L023,L,aplicacion,media,False
+L024,L,aplicacion,baja,False
+L025,L,gestion,media,False
+L026,L,web,media,False
+L027,L,aplicacion,baja,False
+L028,L,web,media,False
+L029,L,gestion,baja,False
+L030,L,web,media,True
+L031,L,gestion,media,True
+L032,L,base de datos,alta,False
+L033,L,gestion,baja,False
+L034,L,aplicacion,baja,False
+L035,L,web,media,True
+L036,L,aplicacion,baja,False
+L037,L,gestion,media,False
+L038,L,base de datos,baja,False
+L039,L,aplicacion,media,False
+L040,L,web,media,True
+L041,L,gestion,baja,False
+L042,L,aplicacion,baja,False
+L043,L,web,baja,False
+L044,L,aplicacion,alta,False
+L045,L,aplicacion,baja,False
+L046,L,web,alta,True
+L047,L,aplicacion,media,False
+L048,L,web,media,False
+L049,L,web,media,False
+L050,L,web,alta,True
+L051,L,base de datos,alta,False
+L052,L,web,media,True
+L053,L,pasarela,media,True
+L054,L,aplicacion,alta,False
+L055,L,base de datos,alta,False
+L056,L,web,media,False
+L057,L,web,alta,False
+L058,L,web,media,False
+L059,L,base de datos,media,False
+L060,L,aplicacion,media,False
+L061,L,web,media,True
+L062,L,aplicacion,media,False
+L063,L,gestion,media,False
+L064,L,web,baja,False
+L065,L,web,media,True
+L066,L,base de datos,alta,False
+L067,L,base de datos,alta,False
+L068,L,aplicacion,alta,False
+L069,L,pasarela,alta,True
+L070,L,base de datos,baja,False
+L071,L,base de datos,alta,False
+L072,L,web,alta,True
+L073,L,aplicacion,media,False
+L074,L,aplicacion,baja,False
+L075,L,aplicacion,media,False
+L076,L,aplicacion,alta,False
+L077,L,web,media,True
+L078,L,aplicacion,media,False
+L079,L,aplicacion,alta,False
+L080,L,gestion,media,True
+L081,L,web,alta,False
+L082,L,base de datos,alta,False
+L083,L,gestion,media,False
+L084,L,web,baja,True
+L085,L,web,media,False
+L086,L,gestion,baja,False
+L087,L,aplicacion,baja,False
+L088,L,base de datos,alta,False
+L089,L,web,media,False
+L090,L,base de datos,media,False
+L091,L,aplicacion,alta,False
+L092,L,base de datos,alta,False
+L093,L,aplicacion,alta,False
+L094,L,aplicacion,alta,False
+L095,L,aplicacion,media,False
+L096,L,web,media,True
+L097,L,web,baja,True
+L098,L,aplicacion,alta,False
+L099,L,base de datos,alta,False
+L100,L,web,baja,True
+L101,L,base de datos,alta,False
+L102,L,aplicacion,media,False
+L103,L,aplicacion,baja,False
+L104,L,gestion,media,False
+L105,L,gestion,media,False
+L106,L,gestion,media,False
+L107,L,gestion,alta,False
+L108,L,gestion,baja,False
+L109,L,base de datos,alta,False
+L110,L,base de datos,baja,False
+L111,L,web,alta,False
+L112,L,aplicacion,media,False
+L113,L,pasarela,alta,False
+L114,L,aplicacion,alta,False
+L115,L,gestion,alta,False
+L116,L,aplicacion,media,False
+L117,L,gestion,media,False
+L118,L,gestion,media,False
+L119,L,aplicacion,media,False
+L120,L,gestion,alta,False
+L121,L,aplicacion,baja,False
+L122,L,base de datos,alta,False
+L123,L,pasarela,alta,True
+L124,L,aplicacion,baja,True
+L125,L,base de datos,alta,False
+L126,L,web,media,False
+L127,L,aplicacion,media,True
+L128,L,web,media,False
+L129,L,base de datos,media,False
+L130,L,aplicacion,media,False
+L131,L,web,alta,False
+L132,L,gestion,alta,False
+L133,L,aplicacion,media,False
+L134,L,gestion,media,False
+L135,L,aplicacion,media,False
+L136,L,web,alta,True
+L137,L,web,media,True
+L138,L,web,media,True
+L139,L,web,media,False
+L140,L,gestion,media,False
+L141,L,aplicacion,media,False
+L142,L,base de datos,alta,False
+L143,L,aplicacion,baja,False
+L144,L,base de datos,alta,False
+L145,L,base de datos,media,False
+L146,L,aplicacion,baja,False
+L147,L,aplicacion,media,False
+L148,L,gestion,media,False
+L149,L,aplicacion,media,False
+L150,L,gestion,media,False
+L151,L,base de datos,baja,False
+L152,L,base de datos,media,False
+L153,L,web,baja,True
+L154,L,web,media,True
+L155,L,web,media,True
+L156,L,web,media,False
+L157,L,web,media,False
+L158,L,aplicacion,baja,False
+L159,L,aplicacion,media,False

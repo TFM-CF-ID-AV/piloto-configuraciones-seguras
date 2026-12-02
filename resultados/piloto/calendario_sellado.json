@@ -1,0 +1,962 @@
+[
+ {
+  "evento": "E001",
+  "servidor": "L3",
+  "control": "L08",
+  "instante": 20512,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E002",
+  "servidor": "L4",
+  "control": "L19",
+  "instante": 21613,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E003",
+  "servidor": "W2",
+  "control": "W20",
+  "instante": 21646,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E004",
+  "servidor": "L1",
+  "control": "L11",
+  "instante": 22322,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E005",
+  "servidor": "W3",
+  "control": "W16",
+  "instante": 23384,
+  "via_alternativa": true,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E006",
+  "servidor": "W3",
+  "control": "W14",
+  "instante": 24686,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E007",
+  "servidor": "L3",
+  "control": "L06",
+  "instante": 25811,
+  "via_alternativa": true,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E008",
+  "servidor": "W4",
+  "control": "W15",
+  "instante": 26383,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E009",
+  "servidor": "L3",
+  "control": "L03",
+  "instante": 26785,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E010",
+  "servidor": "L2",
+  "control": "L13",
+  "instante": 26787,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E011",
+  "servidor": "W4",
+  "control": "W12",
+  "instante": 27089,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E012",
+  "servidor": "W2",
+  "control": "W11",
+  "instante": 27948,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E013",
+  "servidor": "L1",
+  "control": "L14",
+  "instante": 28294,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E014",
+  "servidor": "L1",
+  "control": "L13",
+  "instante": 29048,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E015",
+  "servidor": "W4",
+  "control": "W16",
+  "instante": 29678,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E016",
+  "servidor": "L3",
+  "control": "L20",
+  "instante": 29715,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E017",
+  "servidor": "W4",
+  "control": "W03",
+  "instante": 29995,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E018",
+  "servidor": "L2",
+  "control": "L09",
+  "instante": 30801,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E019",
+  "servidor": "L2",
+  "control": "L05",
+  "instante": 30965,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E020",
+  "servidor": "W3",
+  "control": "W19",
+  "instante": 32266,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E021",
+  "servidor": "W2",
+  "control": "W16",
+  "instante": 32376,
+  "via_alternativa": true,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E022",
+  "servidor": "W2",
+  "control": "W01",
+  "instante": 32678,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E023",
+  "servidor": "W1",
+  "control": "W12",
+  "instante": 32955,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E024",
+  "servidor": "L1",
+  "control": "L09",
+  "instante": 33244,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E025",
+  "servidor": "W4",
+  "control": "W05",
+  "instante": 33403,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E026",
+  "servidor": "L1",
+  "control": "L08",
+  "instante": 34837,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E027",
+  "servidor": "L2",
+  "control": "L17",
+  "instante": 35436,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E028",
+  "servidor": "L3",
+  "control": "L11",
+  "instante": 35449,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E029",
+  "servidor": "W3",
+  "control": "W01",
+  "instante": 35513,
+  "via_alternativa": true,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E030",
+  "servidor": "L3",
+  "control": "L16",
+  "instante": 35620,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E031",
+  "servidor": "W2",
+  "control": "W14",
+  "instante": 36614,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E032",
+  "servidor": "L3",
+  "control": "L19",
+  "instante": 37172,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E033",
+  "servidor": "W1",
+  "control": "W06",
+  "instante": 37393,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E034",
+  "servidor": "L4",
+  "control": "L07",
+  "instante": 37606,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E035",
+  "servidor": "L4",
+  "control": "L08",
+  "instante": 38294,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E036",
+  "servidor": "W1",
+  "control": "W15",
+  "instante": 39758,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E037",
+  "servidor": "W1",
+  "control": "W19",
+  "instante": 40488,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E038",
+  "servidor": "W1",
+  "control": "W14",
+  "instante": 41621,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E039",
+  "servidor": "L3",
+  "control": "L10",
+  "instante": 41699,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E040",
+  "servidor": "W4",
+  "control": "W10",
+  "instante": 42537,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E041",
+  "servidor": "L4",
+  "control": "L13",
+  "instante": 43058,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E042",
+  "servidor": "L3",
+  "control": "L08",
+  "instante": 43313,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E043",
+  "servidor": "W1",
+  "control": "W09",
+  "instante": 44451,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E044",
+  "servidor": "W3",
+  "control": "W02",
+  "instante": 45057,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E045",
+  "servidor": "L3",
+  "control": "L17",
+  "instante": 46227,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E046",
+  "servidor": "L2",
+  "control": "L04",
+  "instante": 46597,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E047",
+  "servidor": "L4",
+  "control": "L15",
+  "instante": 46693,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E048",
+  "servidor": "L2",
+  "control": "L16",
+  "instante": 46979,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E049",
+  "servidor": "W2",
+  "control": "W02",
+  "instante": 47818,
+  "via_alternativa": true,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E050",
+  "servidor": "L3",
+  "control": "L15",
+  "instante": 48960,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E051",
+  "servidor": "L3",
+  "control": "L03",
+  "instante": 50316,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E052",
+  "servidor": "W4",
+  "control": "W16",
+  "instante": 51251,
+  "via_alternativa": true,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E053",
+  "servidor": "W3",
+  "control": "W10",
+  "instante": 51717,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E054",
+  "servidor": "L3",
+  "control": "L20",
+  "instante": 51810,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E055",
+  "servidor": "W3",
+  "control": "W07",
+  "instante": 52211,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E056",
+  "servidor": "L2",
+  "control": "L11",
+  "instante": 53348,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E057",
+  "servidor": "L4",
+  "control": "L01",
+  "instante": 53507,
+  "via_alternativa": true,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E058",
+  "servidor": "L3",
+  "control": "L06",
+  "instante": 54112,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E059",
+  "servidor": "W3",
+  "control": "W06",
+  "instante": 54454,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E060",
+  "servidor": "L1",
+  "control": "L18",
+  "instante": 54678,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E061",
+  "servidor": "L2",
+  "control": "L06",
+  "instante": 55701,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E062",
+  "servidor": "L2",
+  "control": "L13",
+  "instante": 55928,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E063",
+  "servidor": "L4",
+  "control": "L11",
+  "instante": 56951,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E064",
+  "servidor": "W3",
+  "control": "W17",
+  "instante": 57633,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E065",
+  "servidor": "L1",
+  "control": "L14",
+  "instante": 57678,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E066",
+  "servidor": "W1",
+  "control": "W01",
+  "instante": 57820,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E067",
+  "servidor": "W1",
+  "control": "W10",
+  "instante": 58075,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E068",
+  "servidor": "L2",
+  "control": "L02",
+  "instante": 58587,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E069",
+  "servidor": "W3",
+  "control": "W09",
+  "instante": 59139,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E070",
+  "servidor": "L3",
+  "control": "L02",
+  "instante": 59187,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E071",
+  "servidor": "L3",
+  "control": "L01",
+  "instante": 59600,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E072",
+  "servidor": "W3",
+  "control": "W14",
+  "instante": 60748,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E073",
+  "servidor": "L4",
+  "control": "L18",
+  "instante": 61071,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E074",
+  "servidor": "L1",
+  "control": "L16",
+  "instante": 61147,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E075",
+  "servidor": "W1",
+  "control": "W06",
+  "instante": 61210,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E076",
+  "servidor": "W1",
+  "control": "W08",
+  "instante": 61426,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E077",
+  "servidor": "W2",
+  "control": "W17",
+  "instante": 61866,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E078",
+  "servidor": "W2",
+  "control": "W06",
+  "instante": 62083,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E079",
+  "servidor": "W1",
+  "control": "W07",
+  "instante": 62445,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E080",
+  "servidor": "L4",
+  "control": "L14",
+  "instante": 62608,
+  "via_alternativa": true,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E081",
+  "servidor": "L3",
+  "control": "L07",
+  "instante": 63045,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E082",
+  "servidor": "L2",
+  "control": "L03",
+  "instante": 63122,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E083",
+  "servidor": "W1",
+  "control": "W16",
+  "instante": 64748,
+  "via_alternativa": true,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E084",
+  "servidor": "L3",
+  "control": "L18",
+  "instante": 65538,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E085",
+  "servidor": "L1",
+  "control": "L11",
+  "instante": 66320,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E086",
+  "servidor": "W1",
+  "control": "W12",
+  "instante": 66720,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E087",
+  "servidor": "W4",
+  "control": "W07",
+  "instante": 67021,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E088",
+  "servidor": "W2",
+  "control": "W07",
+  "instante": 67155,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E089",
+  "servidor": "W2",
+  "control": "W14",
+  "instante": 67892,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E090",
+  "servidor": "L1",
+  "control": "L15",
+  "instante": 68677,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E091",
+  "servidor": "W1",
+  "control": "W11",
+  "instante": 68686,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E092",
+  "servidor": "W4",
+  "control": "W11",
+  "instante": 68806,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E093",
+  "servidor": "L3",
+  "control": "L08",
+  "instante": 69188,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E094",
+  "servidor": "W3",
+  "control": "W19",
+  "instante": 69366,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E095",
+  "servidor": "W4",
+  "control": "W06",
+  "instante": 69680,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E096",
+  "servidor": "L1",
+  "control": "L10",
+  "instante": 69697,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E097",
+  "servidor": "W1",
+  "control": "W14",
+  "instante": 69793,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E098",
+  "servidor": "L4",
+  "control": "L16",
+  "instante": 71613,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E099",
+  "servidor": "L4",
+  "control": "L12",
+  "instante": 72079,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E100",
+  "servidor": "W1",
+  "control": "W18",
+  "instante": 73382,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E101",
+  "servidor": "L1",
+  "control": "L08",
+  "instante": 73537,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E102",
+  "servidor": "W2",
+  "control": "W18",
+  "instante": 74192,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E103",
+  "servidor": "L3",
+  "control": "L10",
+  "instante": 75924,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E104",
+  "servidor": "L1",
+  "control": "L13",
+  "instante": 76305,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E105",
+  "servidor": "L2",
+  "control": "L04",
+  "instante": 76562,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E106",
+  "servidor": "L4",
+  "control": "L15",
+  "instante": 77074,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E107",
+  "servidor": "W2",
+  "control": "W04",
+  "instante": 77097,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E108",
+  "servidor": "W2",
+  "control": "W20",
+  "instante": 77355,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E109",
+  "servidor": "L2",
+  "control": "L07",
+  "instante": 77527,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E110",
+  "servidor": "W2",
+  "control": "W01",
+  "instante": 77561,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E111",
+  "servidor": "W4",
+  "control": "W08",
+  "instante": 78363,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E112",
+  "servidor": "L1",
+  "control": "L20",
+  "instante": 78374,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E113",
+  "servidor": "W3",
+  "control": "W07",
+  "instante": 78541,
+  "via_alternativa": false,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E114",
+  "servidor": "W4",
+  "control": "W03",
+  "instante": 78612,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E115",
+  "servidor": "W4",
+  "control": "W20",
+  "instante": 78728,
+  "via_alternativa": true,
+  "riesgo": "Baja"
+ },
+ {
+  "evento": "E116",
+  "servidor": "L2",
+  "control": "L17",
+  "instante": 79192,
+  "via_alternativa": false,
+  "riesgo": "Media"
+ },
+ {
+  "evento": "E117",
+  "servidor": "L1",
+  "control": "L02",
+  "instante": 79352,
+  "via_alternativa": true,
+  "riesgo": "Critica"
+ },
+ {
+  "evento": "E118",
+  "servidor": "W1",
+  "control": "W01",
+  "instante": 79400,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E119",
+  "servidor": "L4",
+  "control": "L02",
+  "instante": 79503,
+  "via_alternativa": false,
+  "riesgo": "Alta"
+ },
+ {
+  "evento": "E120",
+  "servidor": "W4",
+  "control": "W13",
+  "instante": 80243,
+  "via_alternativa": false,
+  "riesgo": "Baja"
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "momento": "2026-12-02T13:32:56",
+ "regla": "n = Connor(delta objetivo 0,04 fijo; proporcion de discordantes reestimada); se multiplica por el efecto de diseno 1,5 de la planificacion; si supera las observaciones conformes previstas (800), se amplia la fase completa",
+ "observaciones_sombra_conformes": 300,
+ "p_solo_manual": 0.0733,
+ "p_solo_agente": 0.0,
+ "proporcion_discordantes": 0.0733,
+ "n_necesario": 358.0,
+ "n_con_efecto_diseno": 537.0,
+ "previsto": 800,
+ "ampliar": false,
+ "datos_sombra_en_contraste_principal": false
+}

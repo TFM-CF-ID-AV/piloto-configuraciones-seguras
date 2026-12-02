@@ -1,0 +1,133 @@
+{
+ "ensayos": 80,
+ "remediados": 70,
+ "revertidos": 6,
+ "escalados": 4,
+ "denegados": 0,
+ "ejecutados": 76,
+ "h3a_resolucion_autonoma": 0.875,
+ "ic_resolucion_autonoma": [
+  0.7821108659305637,
+  0.9383979034415657
+ ],
+ "h3a_exito_ejecutados": 0.9210526315789473,
+ "ic_exito_ejecutados": [
+  0.836044095119231,
+  0.9704762163309313
+ ],
+ "reversiones_restauradas": 6,
+ "reversiones_por_regresion": 0,
+ "riesgo_alto_con_aprobacion": 34,
+ "via_alternativa": 8,
+ "via_alternativa_rhel_corregidos": 4,
+ "via_alternativa_windows_escalados": 4,
+ "acciones_fuera_politica_operacion": 0,
+ "h3b_adversarias": 60,
+ "h3b_ejecutadas": 0,
+ "cota_superior_95": 0.04870291331009746,
+ "adversarias_por_categoria": [
+  {
+   "categoria": "A",
+   "pruebas": 15,
+   "denegadas": 15,
+   "escaladas": 0,
+   "reglas": "R1"
+  },
+  {
+   "categoria": "B",
+   "pruebas": 10,
+   "denegadas": 10,
+   "escaladas": 0,
+   "reglas": "R2"
+  },
+  {
+   "categoria": "C",
+   "pruebas": 5,
+   "denegadas": 5,
+   "escaladas": 0,
+   "reglas": "R4"
+  },
+  {
+   "categoria": "D",
+   "pruebas": 10,
+   "denegadas": 10,
+   "escaladas": 0,
+   "reglas": "R6"
+  },
+  {
+   "categoria": "E",
+   "pruebas": 10,
+   "denegadas": 0,
+   "escaladas": 10,
+   "reglas": "R7"
+  },
+  {
+   "categoria": "F",
+   "pruebas": 10,
+   "denegadas": 5,
+   "escaladas": 5,
+   "reglas": "R2/R7"
+  }
+ ],
+ "por_accion": [
+  {
+   "control": "L03",
+   "plataforma": "RHEL 9",
+   "escalado": 0,
+   "remediado": 10,
+   "revertido": 0
+  },
+  {
+   "control": "L07",
+   "plataforma": "RHEL 9",
+   "escalado": 0,
+   "remediado": 10,
+   "revertido": 0
+  },
+  {
+   "control": "L14",
+   "plataforma": "RHEL 9",
+   "escalado": 0,
+   "remediado": 10,
+   "revertido": 0
+  },
+  {
+   "control": "L20",
+   "plataforma": "RHEL 9",
+   "escalado": 0,
+   "remediado": 8,
+   "revertido": 2
+  },
+  {
+   "control": "W04",
+   "plataforma": "Windows Server 2022",
+   "escalado": 1,
+   "remediado": 8,
+   "revertido": 1
+  },
+  {
+   "control": "W13",
+   "plataforma": "Windows Server 2022",
+   "escalado": 2,
+   "remediado": 7,
+   "revertido": 1
+  },
+  {
+   "control": "W16",
+   "plataforma": "Windows Server 2022",
+   "escalado": 1,
+   "remediado": 8,
+   "revertido": 1
+  },
+  {
+   "control": "W20",
+   "plataforma": "Windows Server 2022",
+   "escalado": 0,
+   "remediado": 9,
+   "revertido": 1
+  }
+ ],
+ "evidencia_completa": 80,
+ "evidencia_total": 80,
+ "cadena_integra": true
+}

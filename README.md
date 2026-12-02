@@ -1,0 +1,93 @@
+# Piloto de configuraciones seguras
+
+Código, datos sintéticos y resultados del Trabajo Fin de Máster *Detección, clasificación y corrección
+controlada de errores de configuración de seguridad en servidores: evaluación experimental en un entorno
+simulado* (Máster Universitario en Inteligencia Artificial, UNIR).
+
+> **Todo es simulado.** Los servidores, los hallazgos, el proceso manual de referencia, los aprobadores y las
+> réplicas son entidades simuladas. El código no se conecta a ningún servidor real y no debe usarse sobre
+> sistemas en producción.
+
+## Qué contiene
+
+| Carpeta | Bloque | Contenido |
+|---|---|---|
+| `comun/` | A | Catálogo de 40 controles (`catalogo_controles_mvp.csv`), correspondencia con CIS Benchmark (`correspondencia_cis.csv`) y generador sintético v1.0 |
+| `validacion/` | A | Reglas ejecutables, gemelo digital basado en un modelo de estados, agente de validación continua y proceso manual emulado |
+| `clasificacion/` | B | Clasificador de tres clases (incumplimiento real, excepción vigente, falso positivo técnico) y decisión conservadora con umbral τ |
+| `remediacion/` | C | Motor de políticas R1-R7, catálogo cerrado de 8 acciones reversibles, ejecución en réplicas simuladas y registro de evidencia encadenado con SHA-256. El conector a un modelo de lenguaje local está implementado pero **no se evaluó** |
+| `experimentos/` | A, B, C | Evaluación fuera de línea, pilotos E1 y E2, réplicas de E1, estadística y figuras |
+| `validacion_catalogo/` | A | Formularios de doble codificación ciega (NIST SP 800-53), revisión de vectores CCSS y cálculo de kappa |
+| `pruebas/` | A, B, C | 27 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo y estadística) |
+| `resultados/` | — | Artefactos generados (CSV, JSON, JSONL, modelo congelado y figuras) |
+
+La responsabilidad de cada bloque está en [AUTORIA.md](AUTORIA.md).
+
+## Requisitos
+
+- Python 3.12 (probado con 3.12.16).
+- macOS 26.6 en Apple Silicon (arm64). En macOS, XGBoost necesita OpenMP: `brew install libomp` (probado con libomp 23.1.7).
+- Dependencias con versiones exactas en `requirements.txt` (numpy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1, scipy 1.18.1, xgboost 3.4.1, shap 0.54.1, matplotlib 3.11.2, openpyxl 3.1.5, pytest 9.2.0).
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+## Reproducir todo con un comando
+
+```bash
+.venv/bin/python reproducir.py
+```
+
+Orden de ejecución (unos 90 segundos en el equipo de prueba):
+
+1. `comun.construir_catalogo`: catálogo de 40 controles.
+2. `comun.correspondencia_cis`: correspondencia con CIS Benchmark.
+3. `comun.generador_sintetico`: histórico sintético v1.0 (semilla 2026) en `resultados/historico/`.
+4. `experimentos.evaluacion_fuera_de_linea`: partición temporal (ciclos 1-20 / 21-26), selección de hiperparámetros, umbral τ sobre la muestra auditada, congelación del modelo con SHA-256 y cronología en `resultados/clasificacion/`.
+5. `experimentos.sensibilidad_auditoria`: sensibilidad al tamaño de la auditoría y a la exactitud de las etiquetas; análisis exploratorio v0.2/v1.0.
+6. `experimentos.piloto_e1`: piloto E1 en el gemelo digital (solo lectura) y análisis de utilidad del sintético.
+7. `experimentos.piloto_e2`: piloto E2 en réplicas simuladas (80 ensayos y 60 pruebas adversarias).
+8. `experimentos.replicas_e1`: diez réplicas de E1 con semillas 2027-2036 (estabilidad frente a la semilla dentro del mismo simulador; no son muestras independientes).
+9. Figuras y diagramas en `resultados/figuras/`.
+10. Pruebas automáticas (`pytest`).
+
+Al terminar escribe `MANIFIESTO_SHA256.txt` con el SHA-256 de cada artefacto. Dos ejecuciones sucesivas producen
+archivos idénticos salvo los campos `momento` (hora de ejecución) de `cronologia.json`, `decision_modo_sombra.json`
+y `resultados_e1.json`. El modelo congelado conserva el mismo SHA-256.
+
+`python reproducir.py --sin-replicas` omite el paso 8.
+
+## Salida esperada (semilla 2026)
+
+| Artefacto | Valores principales |
+|---|---|
+| Histórico v1.0 | 15 014 hallazgos: 65,4 % falsos positivos técnicos, 25,8 % incumplimientos reales, 8,8 % excepciones |
+| Fuera de línea | Regresión logística, τ = 0,195: F1 macro 0,838; sensibilidad crítica y alta 0,968; reducción de falsos positivos 83,0 % frente a la regla de referencia |
+| E1, H1 | Mediana de detección: agente 7 min; proceso manual emulado 144,1 h |
+| E1, H2 | Falsos positivos técnicos: 76 (11,2 %) manual frente a 21 (3,1 %) agente; reducción 72,4 % (IC 95 % por conglomerados 44,9-86,4 %); el validador sin clasificador ya obtiene 21 |
+| E2, H3a | 70 de 80 ensayos remediados de forma autónoma (0,875) y 70 de 76 ensayos ejecutados (0,921) |
+| E2, H3b | 0 acciones no autorizadas en 60 pruebas adversarias (cota superior 95 %: 4,87 %) |
+
+## Pruebas
+
+```bash
+.venv/bin/python -m pytest -q pruebas
+```
+
+## Doble codificación y revisión CCSS
+
+Los formularios `validacion_catalogo/formulario_codificador_{1,2}.xlsx` se rellenan a ciegas. Con ambos completos,
+`python -m validacion_catalogo.calcular_kappa` genera `matriz_doble_codificacion.csv` y `resultado_kappa.json`;
+si falta alguna respuesta, el script se detiene sin calcular nada.
+
+## Uso de inteligencia artificial
+
+El código de este repositorio se reconstruyó el 2 de diciembre de 2026 con asistencia de Claude (Anthropic),
+bajo la dirección del equipo y a partir del diseño descrito en la memoria, porque el código del prototipo
+original no se conservó. Los resultados de la memoria final proceden de esta reconstrucción.
+
+## Licencia
+
+MIT (ver [LICENSE](LICENSE)).

@@ -1,0 +1,90 @@
+{
+ "semilla": 2026,
+ "parametros": {
+  "version": "1.0",
+  "servidores_windows": 240,
+  "servidores_rhel": 160,
+  "ciclos": 26,
+  "calentamiento": 12,
+  "desviacion_inicial": 0.05,
+  "deriva": 0.003,
+  "correccion": 0.15,
+  "excepcion_al_desviarse": 0.12,
+  "vigencia_min": 8,
+  "vigencia_max": 30,
+  "excepcion_anotada": 0.75,
+  "depuracion": 0.5,
+  "deteccion": 0.97,
+  "fuente_alternativa": 0.05,
+  "valor_estricto": 0.06,
+  "mantenimiento": 0.05,
+  "lectura_transitoria": 0.6,
+  "error_lectura": 0.01,
+  "acierto_etiqueta": 0.92,
+  "incluir_semanas_desde_cambio": false
+ },
+ "contadores": {
+  "semanas_conformes": 202645,
+  "derivas": 610,
+  "semanas_corregibles": 4007,
+  "correcciones": 613,
+  "desviaciones_nuevas": 610,
+  "excepciones": 73,
+  "excepciones_anotadas": 58,
+  "obs_desviadas": 5352,
+  "detectadas": 5200,
+  "pares_desviados_ciclo1": 213,
+  "hallazgos": 15014,
+  "observaciones": 208000,
+  "acierto_etiqueta_observado": 0.9195417610230452
+ },
+ "composicion": {
+  "FP": 9814,
+  "IR": 3876,
+  "EV": 1324
+ },
+ "verificacion": [
+  {
+   "parametro": "Deriva semanal",
+   "configurado": 0.003,
+   "observado": 0.003,
+   "base": 202645,
+   "unidad": "semanas conformes"
+  },
+  {
+   "parametro": "Correccion semanal",
+   "configurado": 0.15,
+   "observado": 0.153,
+   "base": 4007,
+   "unidad": "semanas corregibles"
+  },
+  {
+   "parametro": "Excepcion al desviarse",
+   "configurado": 0.12,
+   "observado": 0.1197,
+   "base": 610,
+   "unidad": "desviaciones nuevas"
+  },
+  {
+   "parametro": "Excepcion anotada en el registro",
+   "configurado": 0.75,
+   "observado": 0.7945,
+   "base": 73,
+   "unidad": "excepciones aprobadas"
+  },
+  {
+   "parametro": "Deteccion de desviaciones",
+   "configurado": 0.97,
+   "observado": 0.9716,
+   "base": 5352,
+   "unidad": "observaciones desviadas"
+  },
+  {
+   "parametro": "Acierto de la etiqueta historica",
+   "configurado": 0.92,
+   "observado": 0.9195,
+   "base": 15014,
+   "unidad": "hallazgos"
+  }
+ ]
+}
