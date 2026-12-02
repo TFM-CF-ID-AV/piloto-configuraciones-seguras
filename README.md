@@ -4,7 +4,7 @@ Código, datos sintéticos y resultados del Trabajo Fin de Máster *Detección, 
 controlada de errores de configuración de seguridad en servidores: evaluación experimental en un entorno
 simulado* (Máster Universitario en Inteligencia Artificial, UNIR).
 
-> **Todo es simulado.** Los servidores, los hallazgos, el proceso manual de referencia, los aprobadores y las
+> **Todo es simulado.** Los servidores, los hallazgos, el proceso manual emulado, los aprobadores y las
 > réplicas son entidades simuladas. El código no se conecta a ningún servidor real y no debe usarse sobre
 > sistemas en producción.
 
@@ -12,13 +12,13 @@ simulado* (Máster Universitario en Inteligencia Artificial, UNIR).
 
 | Carpeta | Bloque | Contenido |
 |---|---|---|
-| `comun/` | A | Catálogo de 40 controles (`catalogo_controles_mvp.csv`), correspondencia con CIS Benchmark (`correspondencia_cis.csv`) y generador sintético v1.0 |
+| `comun/` | A | Catálogo de 40 controles (`catalogo_controles_mvp.csv`), correspondencia con CIS Benchmark (`correspondencia_cis.csv`), puntuación CCSS (`ccss.py`) y generador sintético v1.0 |
 | `validacion/` | A | Reglas ejecutables, gemelo digital basado en un modelo de estados, agente de validación continua y proceso manual emulado |
 | `clasificacion/` | B | Clasificador de tres clases (incumplimiento real, excepción vigente, falso positivo técnico) y decisión conservadora con umbral τ |
 | `remediacion/` | C | Motor de políticas R1-R7, catálogo cerrado de 8 acciones reversibles, ejecución en réplicas simuladas y registro de evidencia encadenado con SHA-256. El conector a un modelo de lenguaje local está implementado pero **no se evaluó** |
 | `experimentos/` | A, B, C | Evaluación fuera de línea, pilotos E1 y E2, réplicas de E1, estadística y figuras |
 | `validacion_catalogo/` | A | Formularios de doble codificación ciega (NIST SP 800-53), revisión de vectores CCSS y cálculo de kappa |
-| `pruebas/` | A, B, C | 27 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo y estadística) |
+| `pruebas/` | A, B, C | 29 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo, estadística y CCSS) |
 | `resultados/` | — | Artefactos generados (CSV, JSON, JSONL, modelo congelado y figuras) |
 
 La responsabilidad de cada bloque está en [AUTORIA.md](AUTORIA.md).
@@ -44,25 +44,27 @@ Orden de ejecución (unos 90 segundos en el equipo de prueba):
 
 1. `comun.construir_catalogo`: catálogo de 40 controles.
 2. `comun.correspondencia_cis`: correspondencia con CIS Benchmark.
-3. `comun.generador_sintetico`: histórico sintético v1.0 (semilla 2026) en `resultados/historico/`.
-4. `experimentos.evaluacion_fuera_de_linea`: partición temporal (ciclos 1-20 / 21-26), selección de hiperparámetros, umbral τ sobre la muestra auditada, congelación del modelo con SHA-256 y cronología en `resultados/clasificacion/`.
-5. `experimentos.sensibilidad_auditoria`: sensibilidad al tamaño de la auditoría y a la exactitud de las etiquetas; análisis exploratorio v0.2/v1.0.
-6. `experimentos.piloto_e1`: piloto E1 en el gemelo digital (solo lectura) y análisis de utilidad del sintético.
-7. `experimentos.piloto_e2`: piloto E2 en réplicas simuladas (80 ensayos y 60 pruebas adversarias).
-8. `experimentos.replicas_e1`: diez réplicas de E1 con semillas 2027-2036 (estabilidad frente a la semilla dentro del mismo simulador; no son muestras independientes).
-9. Figuras y diagramas en `resultados/figuras/`.
-10. Pruebas automáticas (`pytest`).
+3. `comun.ccss`: puntuación base CCSS de los 40 controles y comparación exploratoria con la severidad preliminar en `resultados/catalogo/`.
+4. `comun.generador_sintetico`: histórico sintético v1.0 (semilla 2026) en `resultados/historico/`.
+5. `experimentos.evaluacion_fuera_de_linea`: partición temporal (ciclos 1-20 / 21-26), selección de hiperparámetros, umbral τ sobre la muestra auditada, congelación del modelo con SHA-256 y cronología en `resultados/clasificacion/`.
+6. `experimentos.sensibilidad_auditoria`: sensibilidad al tamaño de la auditoría y a la exactitud de las etiquetas; análisis exploratorio v0.2/v1.0.
+7. `experimentos.piloto_e1`: piloto E1 en el gemelo digital (solo lectura) y análisis de utilidad del sintético.
+8. `experimentos.piloto_e2`: piloto E2 en réplicas simuladas (80 ensayos y 60 pruebas adversarias).
+9. `experimentos.replicas_e1`: diez réplicas de E1 con semillas 2027-2036 (estabilidad frente a la semilla dentro del mismo simulador; no son muestras independientes).
+10. Figuras y diagramas en `resultados/figuras/`.
+11. Pruebas automáticas (`pytest`).
 
 Al terminar escribe `MANIFIESTO_SHA256.txt` con el SHA-256 de cada artefacto. Dos ejecuciones sucesivas producen
 archivos idénticos salvo los campos `momento` (hora de ejecución) de `cronologia.json`, `decision_modo_sombra.json`
 y `resultados_e1.json`. El modelo congelado conserva el mismo SHA-256.
 
-`python reproducir.py --sin-replicas` omite el paso 8.
+`python reproducir.py --sin-replicas` omite el paso 9.
 
 ## Salida esperada (semilla 2026)
 
 | Artefacto | Valores principales |
 |---|---|
+| Catálogo | CCSS: la banda coincide con la severidad preliminar en 29 de 40 controles (kappa ponderado cuadrático 0,843); comprobación exploratoria interna |
 | Histórico v1.0 | 15 014 hallazgos: 65,4 % falsos positivos técnicos, 25,8 % incumplimientos reales, 8,8 % excepciones |
 | Fuera de línea | Regresión logística, τ = 0,195: F1 macro 0,838; sensibilidad crítica y alta 0,968; reducción de falsos positivos 83,0 % frente a la regla de referencia |
 | E1, H1 | Mediana de detección: agente 7 min; proceso manual emulado 144,1 h |

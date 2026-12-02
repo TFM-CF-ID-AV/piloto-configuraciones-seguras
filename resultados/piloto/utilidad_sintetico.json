@@ -27,11 +27,20 @@
   "e1_p_ir_min": 0.24585526645565128,
   "e1_p_ir_mediana": 0.6004383783988407,
   "e1_semanas_consecutivas": "1 (desviaciones recien inyectadas)",
+  "fuera_de_linea_modelo": "regresion logistica, ciclos 1-20, tau del piloto",
   "fuera_de_linea_ir_ca": 370,
-  "fuera_de_linea_omitidos": 7,
-  "omitidos_semanas_consecutivas_mediana": 35.0,
+  "fuera_de_linea_omitidos": 12,
+  "omitidos_semanas_consecutivas_mediana": 32.5,
   "todos_semanas_consecutivas_mediana": 4.0,
-  "omitidos_con_8_o_mas_semanas": 1.0,
-  "omitidos_con_entrada_caducada": 0.0
+  "omitidos_con_8_o_mas_semanas": 10,
+  "omitidos_con_entrada_registro": 0,
+  "omitidos_con_error_lectura": 1,
+  "omitidos_por_familia": {
+   "SSH": 8,
+   "Cortafuegos": 2,
+   "Cuentas": 1,
+   "Servicios": 1
+  },
+  "p_ir_omitidos_mediana": 0.06243769744189364
  }
 }

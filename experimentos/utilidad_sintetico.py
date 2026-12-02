@@ -41,15 +41,28 @@ def evaluar(gem, congelado):
     out['composicion'] = gem.etiqueta_verdadera.value_counts().to_dict(); out['n'] = len(gem)
     return out
 
-def analisis_sensibilidad(tiempos, hist, congelado):
-    """Por que E1 alcanza sensibilidad 1,000 si fuera de linea no llega: perfil de los casos."""
+def analisis_sensibilidad(tiempos, hist, congelado, ruta_cron='resultados/clasificacion/cronologia.json'):
+    """Por que E1 alcanza sensibilidad 1,000 si fuera de linea no llega: perfil de los casos.
+
+    Fuera de linea se usa el mismo modelo que en la evaluacion del apartado 5.1 (regresion
+    logistica entrenada con los ciclos 1-20, hiperparametros de la etapa de desarrollo y umbral
+    del piloto), no el modelo congelado, que ya vio los ciclos de prueba.
+    """
     ca = tiempos[tiempos.riesgo.isin(['Alta', 'Critica'])]
+    cron = [json.loads(l) for l in open(ruta_cron)] if ruta_cron.endswith('l') else json.load(open(ruta_cron))
+    hp = [c for c in cron if c['etapa'] == '1-desarrollo'][0]['hiperparametros']['regresion_logistica']
+    M.HIPERPARAMETROS['regresion_logistica'] = hp
+    m20 = M.entrenar('regresion_logistica', hist[hist.ciclo <= 20])
     te = hist[hist.ciclo >= 21]; ir = te[(te.etiqueta_verdadera == 'IR') & te.nivel_riesgo_verdadero.isin(['Alta', 'Critica'])]
-    P = congelado['estimador'].predict_proba(M.matriz(ir))[:, M.IR]; omit = ir[P <= congelado['tau']]
+    P = M.probas(m20, ir)[:, M.IR]; omit = ir[P <= congelado['tau']]
     return dict(e1_p_ir_min=float(ca.p_ir_primera.min()), e1_p_ir_mediana=float(ca.p_ir_primera.median()),
                 e1_semanas_consecutivas='1 (desviaciones recien inyectadas)',
+                fuera_de_linea_modelo='regresion logistica, ciclos 1-20, tau del piloto',
                 fuera_de_linea_ir_ca=len(ir), fuera_de_linea_omitidos=len(omit),
                 omitidos_semanas_consecutivas_mediana=float(omit.semanas_consecutivas.median()) if len(omit) else None,
                 todos_semanas_consecutivas_mediana=float(ir.semanas_consecutivas.median()),
-                omitidos_con_8_o_mas_semanas=float((omit.semanas_consecutivas >= 8).mean()) if len(omit) else None,
-                omitidos_con_entrada_caducada=float(omit.entrada_caducada.mean()) if len(omit) else None)
+                omitidos_con_8_o_mas_semanas=int((omit.semanas_consecutivas >= 8).sum()) if len(omit) else 0,
+                omitidos_con_entrada_registro=int((omit.entrada_registro == 1).sum()) if len(omit) else 0,
+                omitidos_con_error_lectura=int((omit.error_lectura == 1).sum()) if len(omit) else 0,
+                omitidos_por_familia=omit.familia.value_counts().to_dict(),
+                p_ir_omitidos_mediana=float(np.median(P[P <= congelado['tau']])) if len(omit) else None)

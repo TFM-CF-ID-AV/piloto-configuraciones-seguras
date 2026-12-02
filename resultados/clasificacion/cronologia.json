@@ -1,7 +1,7 @@
 [
  {
   "etapa": "1-desarrollo",
-  "momento": "2026-12-02T13:32:40",
+  "momento": "2026-12-02T14:11:42",
   "detalle": "hiperparametros por validacion cruzada agrupada en los ciclos 1-14; modelos entrenados con 1-14",
   "hiperparametros": {
    "regresion_logistica": {
@@ -18,7 +18,7 @@
  },
  {
   "etapa": "2-seleccion",
-  "momento": "2026-12-02T13:32:42",
+  "momento": "2026-12-02T14:11:44",
   "modelo": "regresion_logistica",
   "criterio": "mayor reduccion de falsos positivos en la muestra auditada",
   "reducciones_auditadas": {
@@ -29,14 +29,14 @@
  },
  {
   "etapa": "3-evaluacion_sintetica",
-  "momento": "2026-12-02T13:32:42",
+  "momento": "2026-12-02T14:11:45",
   "modelo": "regresion_logistica",
   "sens_ca_prueba": 0.9676,
   "reduccion_fp_prueba": 0.8297
  },
  {
   "etapa": "4-ajuste_umbral",
-  "momento": "2026-12-02T13:32:42",
+  "momento": "2026-12-02T14:11:45",
   "regla": "si sens. critica y alta en prueba < 0,95 con objetivo 0,97, objetivo del piloto = 0,99",
   "se_activo": false,
   "objetivo_piloto": 0.97,
@@ -46,7 +46,7 @@
  },
  {
   "etapa": "5-congelacion",
-  "momento": "2026-12-02T13:32:42",
+  "momento": "2026-12-02T14:11:45",
   "sha256": "ff43ebfe4f1ad95884c0de1e8c92a7df559c6f93f83c08fd3e9b8f22f9084c12",
   "ciclos_entrenamiento": "1-26"
  }

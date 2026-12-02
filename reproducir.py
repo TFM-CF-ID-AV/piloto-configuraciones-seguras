@@ -12,6 +12,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 PASOS = [
     ('Catalogo de 40 controles', [sys.executable, '-m', 'comun.construir_catalogo']),
     ('Correspondencia con CIS Benchmark', [sys.executable, '-m', 'comun.correspondencia_cis']),
+    ('Puntuacion CCSS de los controles', [sys.executable, '-m', 'comun.ccss']),
     ('Historico sintetico v1.0 (semilla 2026)', [sys.executable, '-m', 'comun.generador_sintetico']),
     ('Evaluacion fuera de linea, umbral y congelacion', [sys.executable, '-m', 'experimentos.evaluacion_fuera_de_linea']),
     ('Sensibilidad a la auditoria y exploratorio v0.2/v1.0', [sys.executable, '-m', 'experimentos.sensibilidad_auditoria']),

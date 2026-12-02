@@ -1,0 +1,107 @@
+{
+ "controles": 40,
+ "coincidencias": 29,
+ "acuerdo": 0.725,
+ "kappa_ponderado_cuadratico": 0.843,
+ "bandas": {
+  "Baja": "< 4,0",
+  "Media": "4,0-5,9",
+  "Alta": "6,0-8,9",
+  "Critica": ">= 9,0"
+ },
+ "distribucion_ccss": {
+  "Media": 14,
+  "Baja": 16,
+  "Alta": 7,
+  "Critica": 3
+ },
+ "distribucion_preliminar": {
+  "Media": 15,
+  "Baja": 11,
+  "Alta": 11,
+  "Critica": 3
+ },
+ "discrepancias": [
+  {
+   "id": "W08",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 4.3,
+   "salto": -1
+  },
+  {
+   "id": "W10",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 5.8,
+   "salto": -1
+  },
+  {
+   "id": "W11",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 5.8,
+   "salto": -1
+  },
+  {
+   "id": "W13",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "W14",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "W15",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "L11",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 4.4,
+   "salto": -1
+  },
+  {
+   "id": "L12",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "L13",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 3.2,
+   "salto": -1
+  },
+  {
+   "id": "L19",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 5.8,
+   "salto": -1
+  },
+  {
+   "id": "L20",
+   "preliminar": "Media",
+   "ccss": "Alta",
+   "puntuacion": 7.0,
+   "salto": 1
+  }
+ ],
+ "rango": [
+  1.0,
+  10.0
+ ]
+}
