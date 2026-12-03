@@ -15,3 +15,9 @@ manual del código por cada responsable de bloque está pendiente y se registrar
 confirmaciones de cambios (commits) de este repositorio registra quién publicó cada cambio. El generador sintético
 se asigna al bloque A y el clasificador al bloque B para separar a quien genera los datos de quien los modela,
 una mitigación organizativa de la circularidad, no un control suficiente.
+
+## Cambios posteriores a la reconstrucción
+
+| Fecha | Bloque | Cambio | Motivo |
+|---|---|---|---|
+| 3 de diciembre de 2026 | C | Prueba `test_r3_riesgo_critico_se_deniega_incluso_con_aprobacion` en `pruebas/test_politica.py`; el total pasa de 29 a 30 pruebas. | Las 60 pruebas adversarias de E2 no activan la denegación por riesgo crítico de R3, porque las ocho acciones del catálogo son de severidad media o baja. La prueba amplía el catálogo con dos acciones hipotéticas para comprobar esa denegación, también con una aprobación firmada. Se añadió con asistencia de IA y no sustituye a la revisión manual del bloque C. |

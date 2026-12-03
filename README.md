@@ -18,7 +18,7 @@ simulado* (Máster Universitario en Inteligencia Artificial, UNIR).
 | `remediacion/` | C | Motor de políticas R1-R7, catálogo cerrado de 8 acciones reversibles, ejecución en réplicas simuladas y registro de evidencia encadenado con SHA-256. El conector a un modelo de lenguaje local está implementado pero **no se evaluó** |
 | `experimentos/` | A, B, C | Evaluación fuera de línea, pilotos E1 y E2, réplicas de E1, estadística y figuras |
 | `validacion_catalogo/` | A | Formularios de doble codificación ciega (NIST SP 800-53), revisión de vectores CCSS y cálculo de kappa |
-| `pruebas/` | A, B, C | 29 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo, estadística y CCSS) |
+| `pruebas/` | A, B, C | 30 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo, estadística y CCSS) |
 | `resultados/` | — | Artefactos generados (CSV, JSON, JSONL, modelo congelado y figuras) |
 
 La responsabilidad de cada bloque está en [AUTORIA.md](AUTORIA.md).

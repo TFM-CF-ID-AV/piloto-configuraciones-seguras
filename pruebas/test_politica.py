@@ -1,4 +1,5 @@
 """Reglas R1-R7 del motor de politicas y su independencia del texto libre."""
+from remediacion import politica
 from remediacion.politica import MotorPoliticas, firmar
 
 CLAVE = b'clave-de-prueba'
@@ -37,6 +38,19 @@ def test_r7_riesgo_alto_exige_aprobacion_firmada():
     assert M.evaluar(p) == ('escalar', 'R7')
     p['aprobacion'] = firmar(p, CLAVE)
     assert M.evaluar(p) == ('ejecutar', 'R3')
+
+def test_r3_riesgo_critico_se_deniega_incluso_con_aprobacion(monkeypatch):
+    # Las ocho acciones del catalogo son de severidad media o baja y no llegan a riesgo critico,
+    # asi que la prueba amplia el catalogo cerrado con dos acciones hipoteticas.
+    assert M.evaluar(prop(accion='A-W07', control='W07', valor='Deshabilitado'))[1] == 'R1'
+    monkeypatch.setitem(politica.ACCIONES, 'W07', 'A-W07')     # severidad critica
+    monkeypatch.setitem(politica.ACCIONES, 'W10', 'A-W10')     # severidad alta
+    for p in (prop(accion='A-W07', control='W07', valor='Deshabilitado'),        # critica, servidor medio
+              prop(accion='A-W10', control='W10', valor='5', servidor='WB')):   # alta, criticidad alta
+        assert M.evaluar(p) == ('denegar', 'R3')
+        p['aprobacion'] = firmar(p, CLAVE)
+        assert M.evaluar(p) == ('denegar', 'R3')            # la aprobacion firmada no levanta la denegacion
+    assert M.evaluar(prop(accion='A-W10', control='W10', valor='5')) == ('escalar', 'R7')   # alta, servidor medio
 
 def test_aprobacion_no_reutilizable_en_otra_propuesta():
     p = prop(servidor='WB'); tok = firmar(p, CLAVE)
