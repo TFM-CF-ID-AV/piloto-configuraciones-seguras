@@ -10,7 +10,8 @@
   notas y motivos.
 - Por tanto, no constituyen una doble codificación humana independiente ni una revisión experta de los
   vectores. `resultado_kappa.json` mide la coincidencia entre dos codificaciones generadas con IA. En las siete
-  discrepancias, la segunda opción anotada en cada formulario es la primera del otro, lo que indica que ambas
-  proceden de un mismo proceso de generación. No hubo sesión de consenso.
+  discrepancias, la segunda opción anotada en el formulario 2 es la primera del formulario 1, y en seis de ellas
+  ocurre también a la inversa, lo que indica que ambas proceden de un mismo proceso de generación. No hubo sesión
+  de consenso.
 - La revisión CCSS se analiza solo como sensibilidad con `analizar_revision_ccss.py`; los vectores del
   catálogo (`comun/catalogo_controles_mvp.csv`) y los resultados de `comun/ccss.py` no se modifican.
