@@ -1,0 +1,41 @@
+id,codificador_1,codificador_2,coincide,notas_1,notas_2
+L01,AC-6,AC-17,False,AC-17: evita acceso remoto directo como root.,AC-6: restringe ingreso privilegiado por SSH.
+L02,IA-5,IA-5,True,Evita autenticadores sin contraseña.,Prohíbe un secreto vacío.
+L03,AC-7,AC-7,True,Limita intentos dentro de SSH.,Acota intentos de autenticación por conexión.
+L04,SC-10,SC-10,True,AC-12: desconecta clientes sin respuesta.,ClientAlive detecta conexiones sin respuesta.
+L05,AU-2,AU-12,False,AU-12: define eventos de SSH.,AU-2: generación de eventos del servicio SSH.
+L06,IA-5,IA-5,True,Establece longitud mínima.,Longitud obligatoria de contraseña.
+L07,IA-5,IA-5,True,Define vigencia de credenciales.,Vigencia máxima según política.
+L08,AC-7,AC-7,True,Aplica bloqueo por fallos.,faillock limita intentos consecutivos.
+L09,AC-3,AC-3,True,Hace cumplir la política MAC.,Aplicación obligatoria de controles de acceso.
+L10,SC-7,SC-7,True,Controla conexiones del host.,Control de tráfico entrante y saliente.
+L11,AU-12,AU-12,True,Habilita la generación de auditoría.,Disponibilidad del subsistema de auditoría.
+L12,AU-2,AU-2,True,Define operaciones sobre archivos a registrar.,Selección de eventos sensibles en el agente.
+L13,AC-3,AC-3,True,Restringe acceso a hashes de credenciales.,IA-5: acceso restringido al archivo de hashes.
+L14,SC-7,SC-7,True,Evita tránsito de paquetes no autorizado.,Impide uso del host como pasarela.
+L15,SC-7,SC-7,True,Restringe cambios de ruta por ICMP.,Protege decisiones de encaminamiento.
+L16,CM-7,CM-7,True,Elimina un servicio inseguro.,Retira un protocolo de acceso sin cifrado.
+L17,CM-7,CM-7,True,Deshabilita descubrimiento innecesario.,Minimiza exposición de mDNS.
+L18,CM-7,CM-6,False,CM-6: restringe funciones de montaje.,CM-7: parámetros seguros del punto de montaje.
+L19,SC-13,SC-13,True,Excluye algoritmos criptográficos heredados.,Selecciona una política criptográfica segura.
+L20,SI-7,CM-14,False,CM-14: verifica integridad de paquetes.,SI-7: exige componente firmado y verificado.
+W01,IA-5,IA-5,True,Longitud del autenticador.,Política de longitud de credenciales.
+W02,IA-5,IA-5,True,Fortaleza de la contraseña.,Requisito de composición del secreto.
+W03,IA-5,IA-5,True,Ciclo de vida del autenticador.,Gestión de la expiración de claves.
+W04,AC-7,AC-7,True,Límite de fallos consecutivos.,Control contra fuerza bruta.
+W05,AC-7,AC-7,True,Tiempo de bloqueo tras los fallos.,Mantiene la restricción temporal de acceso.
+W06,AC-2,AC-2,True,Deshabilitación de cuenta innecesaria.,Control del estado de cuentas locales.
+W07,CM-7,CM-7,True,Elimina un protocolo heredado.,Reduce la superficie de ataque.
+W08,SC-8,SC-8,True,Integridad del tráfico SMB.,SC-13 como alternativa por la firma.
+W09,IA-2,AC-17,False,Autenticación previa a la sesión RDP.,IA-2: requisito específico del acceso RDP.
+W10,IA-2,IA-2,True,Restringe mecanismos de autenticación.,SC-13: elimina LM y NTLM antiguos.
+W11,IA-5,IA-5,True,Evita persistir hashes débiles.,SC-28: protección de secretos persistidos.
+W12,AC-3,AC-14,False,AC-14: restringe la consulta anónima.,AC-3: prohíbe enumerar sin autenticación.
+W13,AU-2,AU-2,True,Define eventos de inicio de sesión.,Éxitos y fallos como eventos auditables.
+W14,AU-2,AU-2,True,Selecciona cambios de política a auditar.,Registro de cambios en la configuración.
+W15,AU-2,AU-2,True,Audita eventos de gestión de usuarios.,"Trazabilidad de altas, bajas y cambios."
+W16,AU-4,AU-4,True,Capacidad mínima del registro.,Evita agotar espacio de auditoría.
+W17,SC-7,SC-7,True,Filtrado del tráfico del host.,Control perimetral a nivel del servidor.
+W18,CM-7,CM-7,True,Reduce servicios innecesarios.,Menos componentes expuestos a la red.
+W19,IA-4,AC-2,False,AC-2: administra el identificador.,IA-4: cambio de nombre de cuenta integrada.
+W20,CM-7,CM-7,True,Deshabilita ejecución automática.,Desactiva una funcionalidad de riesgo.

@@ -17,7 +17,7 @@ simulado* (Máster Universitario en Inteligencia Artificial, UNIR).
 | `clasificacion/` | B | Clasificador de tres clases (incumplimiento real, excepción vigente, falso positivo técnico) y decisión conservadora con umbral τ |
 | `remediacion/` | C | Motor de políticas R1-R7, catálogo cerrado de 8 acciones reversibles, ejecución en réplicas simuladas y registro de evidencia encadenado con SHA-256. El conector a un modelo de lenguaje local está implementado pero **no se evaluó** |
 | `experimentos/` | A, B, C | Evaluación fuera de línea, pilotos E1 y E2, réplicas de E1, estadística y figuras |
-| `validacion_catalogo/` | A | Formularios de doble codificación ciega (NIST SP 800-53), revisión de vectores CCSS y cálculo de kappa |
+| `validacion_catalogo/` | A | Formularios de doble codificación (NIST SP 800-53) y de revisión de vectores CCSS, generados con IA (`PROCEDENCIA.md`); cálculo del kappa y análisis de sensibilidad CCSS |
 | `pruebas/` | A, B, C | 30 pruebas automáticas (reglas, políticas, cadena de evidencia, determinismo, estadística y CCSS) |
 | `resultados/` | — | Artefactos generados (CSV, JSON, JSONL, modelo congelado y figuras) |
 
@@ -64,7 +64,7 @@ y `resultados_e1.json`. El modelo congelado conserva el mismo SHA-256.
 
 | Artefacto | Valores principales |
 |---|---|
-| Catálogo | CCSS: la banda coincide con la severidad preliminar en 29 de 40 controles (kappa ponderado cuadrático 0,843); comprobación exploratoria interna |
+| Catálogo | CCSS: la banda coincide con la severidad preliminar en 29 de 40 controles (kappa ponderado cuadrático 0,843); comprobación exploratoria interna. Doble codificación generada con IA: 33 de 40 coincidencias (kappa de Cohen 0,807), sin valor como fiabilidad entre codificadores humanos. Con los vectores de la revisión generada con IA, 21 de 40 (kappa ponderado 0,527) |
 | Histórico v1.0 | 15 014 hallazgos: 65,4 % falsos positivos técnicos, 25,8 % incumplimientos reales, 8,8 % excepciones |
 | Fuera de línea | Regresión logística, τ = 0,195: F1 macro 0,838; sensibilidad crítica y alta 0,968; reducción de falsos positivos 83,0 % frente a la regla de referencia |
 | E1, H1 | Mediana de detección: agente 7 min; proceso manual emulado 144,1 h |
@@ -80,9 +80,13 @@ y `resultados_e1.json`. El modelo congelado conserva el mismo SHA-256.
 
 ## Doble codificación y revisión CCSS
 
-Los formularios `validacion_catalogo/formulario_codificador_{1,2}.xlsx` se rellenan a ciegas. Con ambos completos,
-`python -m validacion_catalogo.calcular_kappa` genera `matriz_doble_codificacion.csv` y `resultado_kappa.json`;
-si falta alguna respuesta, el script se detiene sin calcular nada.
+Los formularios `validacion_catalogo/formulario_codificador_{1,2}.xlsx` y `revision_ccss.xlsx` se previeron para
+rellenarse a ciegas por integrantes del grupo, pero contienen propuestas generadas con IA y adoptadas sin cambios
+(`validacion_catalogo/PROCEDENCIA.md`). `python -m validacion_catalogo.calcular_kappa` genera
+`matriz_doble_codificacion.csv` y `resultado_kappa.json`, y se detiene si falta alguna respuesta.
+`python -m validacion_catalogo.analizar_revision_ccss` recalcula la puntuación CCSS con los vectores revisados como
+análisis de sensibilidad y escribe `revision_ccss_puntuaciones.csv` y `resultado_revision_ccss.json`, sin modificar
+el catálogo.
 
 ## Verificación de citas de la memoria
 

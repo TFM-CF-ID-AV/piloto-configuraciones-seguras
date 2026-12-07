@@ -1,0 +1,41 @@
+id,de_acuerdo,vector_original,vector_revisado,metricas_cambiadas,puntuacion_original,puntuacion_revisada,banda_original,banda_revisada,severidad_preliminar,motivo
+W01,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,Reduce posibilidades de adivinar credenciales.
+W02,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,La baja complejidad facilita comprometer credenciales.
+W03,No,N/H/N/P/N/N,N/H/N/P/P/N,1,2.6,4.0,Baja,Media,Baja,Una clave comprometida puede permitir también cambios.
+W04,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,Más intentos facilitan ataques de contraseña.
+W05,No,N/H/N/P/N/N,N/H/N/P/P/N,1,2.6,4.0,Baja,Media,Baja,Bloqueo corto facilita reintentos y posibles cambios.
+W06,Si,N/L/N/P/P/N,N/L/N/P/P/N,0,6.4,6.4,Alta,Alta,Alta,Invitado habilitado amplía acceso sin identificación.
+W07,No,N/L/N/C/C/C,N/M/N/P/P/P,4,10.0,6.8,Critica,Alta,Critica,SMBv1 por sí solo no implica compromiso total.
+W08,Si,A/M/N/P/P/N,A/M/N/P/P/N,0,4.3,4.3,Media,Media,Alta,Alteración del tráfico requiere posición de red.
+W09,Si,N/M/N/P/P/P,N/M/N/P/P/P,0,6.8,6.8,Alta,Alta,Alta,Sin NLA aumenta la exposición del servicio RDP.
+W10,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Alta,LM y NTLM débiles favorecen captura o abuso de credenciales.
+W11,No,N/M/N/P/P/N,L/M/S/P/N/N,3,5.8,1.5,Media,Baja,Alta,Extraer hashes almacenados suele requerir acceso local.
+W12,Si,N/L/N/P/N/N,N/L/N/P/N/N,0,5.0,5.0,Media,Media,Media,La enumeración revela nombres de cuentas.
+W13,Si,L/M/S/N/P/N,L/M/S/N/P/N,0,1.5,1.5,Baja,Baja,Media,Sin registro disminuye la trazabilidad de accesos.
+W14,Si,L/M/S/N/P/N,L/M/S/N/P/N,0,1.5,1.5,Baja,Baja,Media,Sin eventos se pierde evidencia de cambios de auditoría.
+W15,Si,L/M/S/N/P/N,L/M/S/N/P/N,0,1.5,1.5,Baja,Baja,Media,Cambios de cuentas podrían quedar sin registro.
+W16,No,L/H/S/N/P/N,L/M/S/N/P/N,1,1.0,1.5,Baja,Baja,Baja,Agotar el registro depende de la tasa de eventos.
+W17,Si,N/L/N/P/P/N,N/L/N/P/P/N,0,6.4,6.4,Alta,Alta,Alta,Firewall inactivo aumenta exposición de servicios.
+W18,No,N/M/S/P/P/N,N/M/S/P/P/P,1,4.9,6.0,Media,Alta,Media,Un fallo explotable podría afectar también el servicio.
+W19,No,N/H/N/P/N/N,N/H/N/N/N/N,1,2.6,0.0,Baja,Baja,Baja,El nombre conocido no concede acceso por sí solo.
+W20,Si,L/H/S/P/P/N,L/H/S/P/P/N,0,2.4,2.4,Baja,Baja,Baja,La ejecución requiere interacción o medio local.
+L01,Si,N/L/N/P/P/N,N/L/N/P/P/N,0,6.4,6.4,Alta,Alta,Alta,El acceso directo de root amplía el riesgo de autenticación.
+L02,No,N/L/N/C/C/C,N/L/N/P/P/P,3,10.0,7.5,Critica,Alta,Critica,El impacto depende de los privilegios de la cuenta.
+L03,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,Intentos ilimitados favorecen fuerza bruta sobre SSH.
+L04,No,N/H/S/P/N/N,N/H/S/P/P/N,1,2.1,3.6,Baja,Baja,Baja,Una sesión retenida puede permitir cambios no autorizados.
+L05,Si,L/H/S/N/P/N,L/H/S/N/P/N,0,1.0,1.0,Baja,Baja,Baja,Menor registro dificulta reconstruir eventos SSH.
+L06,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,Longitud reducida favorece adivinación de claves.
+L07,Si,N/H/N/P/N/N,N/H/N/P/N/N,0,2.6,2.6,Baja,Baja,Baja,Vigencia prolongada amplía exposición de una clave.
+L08,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Media,Más intentos fallidos facilitan adivinar credenciales.
+L09,Si,N/M/N/P/P/P,N/M/N/P/P/P,0,6.8,6.8,Alta,Alta,Alta,Modo permisivo deja de bloquear operaciones indebidas.
+L10,Si,N/L/N/P/P/N,N/L/N/P/P/N,0,6.4,6.4,Alta,Alta,Alta,Firewall inactivo permite conexiones no previstas.
+L11,No,L/M/S/N/C/N,L/M/S/N/P/N,1,4.4,1.5,Media,Baja,Alta,La pérdida de trazabilidad no implica integridad total.
+L12,Si,L/M/S/N/P/N,L/M/S/N/P/N,0,1.5,1.5,Baja,Baja,Media,Sin reglas se pierde trazabilidad sobre archivos sensibles.
+L13,No,L/L/S/P/P/N,L/L/S/P/N/N,1,3.2,1.7,Baja,Baja,Media,Lectura de hashes no implica escritura del archivo.
+L14,No,N/M/N/P/P/N,N/M/S/P/P/N,1,5.8,4.9,Media,Media,Media,El reenvío requiere acceso y condiciones de enrutamiento.
+L15,No,A/H/N/N/P/N,A/M/N/P/P/P,3,1.8,5.4,Baja,Media,Baja,"El desvío de tráfico puede afectar C, I y A."
+L16,No,N/L/N/C/C/P,N/M/S/P/P/N,5,9.7,4.9,Critica,Media,Critica,Telnet requiere autenticación y expone credenciales.
+L17,Si,A/H/N/P/N/N,A/H/N/P/N/N,0,1.8,1.8,Baja,Baja,Baja,mDNS expone información a la red adyacente.
+L18,No,L/M/S/N/P/N,L/M/S/P/P/P,2,1.5,4.1,Baja,Media,Baja,Una ejecución local indebida puede afectar datos y servicio.
+L19,Si,N/M/N/P/P/N,N/M/N/P/P/N,0,5.8,5.8,Media,Media,Alta,LEGACY habilita mecanismos criptográficos débiles.
+L20,No,N/M/S/P/C/N,N/H/S/C/P/P,4,7.0,6.1,Alta,Alta,Media,Paquete malicioso requiere instalación y origen controlado.

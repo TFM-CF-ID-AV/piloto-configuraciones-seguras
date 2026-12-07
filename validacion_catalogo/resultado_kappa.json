@@ -1,0 +1,21 @@
+{
+ "codificador_1": "Christian Flores Terreros",
+ "fecha_1": "2026-12-03 00:00:00",
+ "codificador_2": "Ariel Villacis De La Cueva",
+ "fecha_2": "2026-12-03 00:00:00",
+ "controles": 40,
+ "coincidencias": 33,
+ "acuerdo_observado": 0.825,
+ "acuerdo_esperado": 0.092,
+ "kappa_cohen": 0.807,
+ "categorias": 20,
+ "discrepancias": [
+  "L01",
+  "L05",
+  "L18",
+  "L20",
+  "W09",
+  "W12",
+  "W19"
+ ]
+}

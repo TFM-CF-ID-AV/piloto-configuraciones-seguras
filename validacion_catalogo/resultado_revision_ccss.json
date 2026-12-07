@@ -1,0 +1,222 @@
+{
+ "controles": 40,
+ "vectores_revisados": 16,
+ "metricas_cambiadas": 33,
+ "bandas_cambiadas": [
+  {
+   "id": "W03",
+   "original": "Baja",
+   "revisada": "Media",
+   "puntuacion_original": 2.6,
+   "puntuacion_revisada": 4.0
+  },
+  {
+   "id": "W05",
+   "original": "Baja",
+   "revisada": "Media",
+   "puntuacion_original": 2.6,
+   "puntuacion_revisada": 4.0
+  },
+  {
+   "id": "W07",
+   "original": "Critica",
+   "revisada": "Alta",
+   "puntuacion_original": 10.0,
+   "puntuacion_revisada": 6.8
+  },
+  {
+   "id": "W11",
+   "original": "Media",
+   "revisada": "Baja",
+   "puntuacion_original": 5.8,
+   "puntuacion_revisada": 1.5
+  },
+  {
+   "id": "W18",
+   "original": "Media",
+   "revisada": "Alta",
+   "puntuacion_original": 4.9,
+   "puntuacion_revisada": 6.0
+  },
+  {
+   "id": "L02",
+   "original": "Critica",
+   "revisada": "Alta",
+   "puntuacion_original": 10.0,
+   "puntuacion_revisada": 7.5
+  },
+  {
+   "id": "L11",
+   "original": "Media",
+   "revisada": "Baja",
+   "puntuacion_original": 4.4,
+   "puntuacion_revisada": 1.5
+  },
+  {
+   "id": "L15",
+   "original": "Baja",
+   "revisada": "Media",
+   "puntuacion_original": 1.8,
+   "puntuacion_revisada": 5.4
+  },
+  {
+   "id": "L16",
+   "original": "Critica",
+   "revisada": "Media",
+   "puntuacion_original": 9.7,
+   "puntuacion_revisada": 4.9
+  },
+  {
+   "id": "L18",
+   "original": "Baja",
+   "revisada": "Media",
+   "puntuacion_original": 1.5,
+   "puntuacion_revisada": 4.1
+  }
+ ],
+ "coincidencias_preliminar_original": 29,
+ "coincidencias_preliminar_revisada": 21,
+ "kappa_ponderado_original": 0.843,
+ "kappa_ponderado_revisado": 0.527,
+ "distribucion_revisada": {
+  "Baja": 14,
+  "Media": 16,
+  "Alta": 10,
+  "Critica": 0
+ },
+ "discrepancias_revisadas": [
+  {
+   "id": "W03",
+   "preliminar": "Baja",
+   "ccss": "Media",
+   "puntuacion": 4.0,
+   "salto": 1
+  },
+  {
+   "id": "W05",
+   "preliminar": "Baja",
+   "ccss": "Media",
+   "puntuacion": 4.0,
+   "salto": 1
+  },
+  {
+   "id": "W07",
+   "preliminar": "Critica",
+   "ccss": "Alta",
+   "puntuacion": 6.8,
+   "salto": -1
+  },
+  {
+   "id": "W08",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 4.3,
+   "salto": -1
+  },
+  {
+   "id": "W10",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 5.8,
+   "salto": -1
+  },
+  {
+   "id": "W11",
+   "preliminar": "Alta",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -2
+  },
+  {
+   "id": "W13",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "W14",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "W15",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "W18",
+   "preliminar": "Media",
+   "ccss": "Alta",
+   "puntuacion": 6.0,
+   "salto": 1
+  },
+  {
+   "id": "L02",
+   "preliminar": "Critica",
+   "ccss": "Alta",
+   "puntuacion": 7.5,
+   "salto": -1
+  },
+  {
+   "id": "L11",
+   "preliminar": "Alta",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -2
+  },
+  {
+   "id": "L12",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.5,
+   "salto": -1
+  },
+  {
+   "id": "L13",
+   "preliminar": "Media",
+   "ccss": "Baja",
+   "puntuacion": 1.7,
+   "salto": -1
+  },
+  {
+   "id": "L15",
+   "preliminar": "Baja",
+   "ccss": "Media",
+   "puntuacion": 5.4,
+   "salto": 1
+  },
+  {
+   "id": "L16",
+   "preliminar": "Critica",
+   "ccss": "Media",
+   "puntuacion": 4.9,
+   "salto": -2
+  },
+  {
+   "id": "L18",
+   "preliminar": "Baja",
+   "ccss": "Media",
+   "puntuacion": 4.1,
+   "salto": 1
+  },
+  {
+   "id": "L19",
+   "preliminar": "Alta",
+   "ccss": "Media",
+   "puntuacion": 5.8,
+   "salto": -1
+  },
+  {
+   "id": "L20",
+   "preliminar": "Media",
+   "ccss": "Alta",
+   "puntuacion": 6.1,
+   "salto": 1
+  }
+ ]
+}
