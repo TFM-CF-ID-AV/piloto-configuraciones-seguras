@@ -2,7 +2,7 @@
 
 Uso:  python validacion_catalogo/analizar_revision_ccss.py
 Lee revision_ccss.xlsx (hoja Vectores). Las propuestas de ese formulario se generaron con una
-herramienta de IA (vease PROCEDENCIA.md), asi que no sustituyen a los vectores del catalogo: se
+herramienta de IA (vease AUTORIA.md), asi que no sustituyen a los vectores del catalogo: se
 recalcula la puntuacion con los vectores revisados y se compara la banda con la severidad
 preliminar, como hace comun/ccss.py con los vectores originales. Escribe
 revision_ccss_puntuaciones.csv y resultado_revision_ccss.json en esta carpeta.
