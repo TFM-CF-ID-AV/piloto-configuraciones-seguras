@@ -95,7 +95,7 @@ def fig09(off, out):
 def fig10(tm, e1, out):
     fig, ax = plt.subplots(1, 2, figsize=(11, 4), gridspec_kw=dict(width_ratios=[1.3, 1]))
     a = tm.agente_min.dropna() / 60; m = tm.manual_min.dropna() / 60
-    bp = ax[0].boxplot([a.clip(lower=1 / 120), m], tick_labels=['Agente', 'Proceso manual\nemulado'], widths=.5, patch_artist=True, showfliers=True,
+    bp = ax[0].boxplot([a.clip(lower=1 / 120), m], tick_labels=['Sistema', 'Proceso manual\nemulado'], widths=.5, patch_artist=True, showfliers=True,
                        medianprops=dict(color='#262626', lw=1.6))
     for p, c in zip(bp['boxes'], (AZUL, GRIS)): p.set_facecolor(c); p.set_alpha(.35)
     ax[0].set_yscale('log'); ejes_horas(ax[0].yaxis); ax[0].set_ylim(1 / 120, 600)
@@ -113,7 +113,7 @@ def fig10(tm, e1, out):
 
 def fig11(e1, out):
     fig, ax = plt.subplots(figsize=(7.4, 4.2))
-    for k, col, nom in (('agente', AZUL, 'Agente'), ('manual', GRIS, 'Proceso manual emulado')):
+    for k, col, nom in (('agente', AZUL, 'Sistema'), ('manual', GRIS, 'Proceso manual emulado')):
         c = np.array(e1['km'][k])
         if not len(c): continue
         t = np.concatenate([[1 / 120], np.maximum(c[:, 0], 1 / 120)]); F = np.concatenate([[0], c[:, 1]])
@@ -122,7 +122,7 @@ def fig11(e1, out):
     ax.set_xscale('log'); ejes_horas(ax.xaxis); ax.set_xlim(1 / 120, 600); coma(ax, 'y', 1)
     ax.set_xlabel('Tiempo desde la inyección (escala logarítmica)'); ax.set_ylabel('Proporción de desviaciones notificadas')
     ax.set_ylim(0, 1.02); ax.legend(frameon=False, fontsize=8.5, loc='center', bbox_to_anchor=(.58, .55))
-    ax.set_title('Curva de Kaplan-Meier del tiempo hasta la detección (eventos no detectados censurados)', loc='left', fontsize=9.5)
+    ax.set_title('Curva de Kaplan-Meier (no detectados: censurados al final del seguimiento)', loc='left', fontsize=9.5)
     fig.savefig(os.path.join(out, 'kaplan_meier_e1.png')); plt.close(fig)
 
 def main(dir_res, out):

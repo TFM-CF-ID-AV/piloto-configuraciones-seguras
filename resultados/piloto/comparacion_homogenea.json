@@ -1,0 +1,89 @@
+{
+ "tau_piloto": 0.195,
+ "n": 226,
+ "pares": 102,
+ "regla": {
+  "umbral_piloto": {
+   "particion_sintetica": {
+    "f1_macro": 0.8381522503194377,
+    "recall_ir": 0.9483173076923077,
+    "fp_accionables": 387,
+    "fp_total": 2272
+   },
+   "historico_a_gemelo": {
+    "f1_macro": 0.6190476190476191,
+    "recall_ir": 0.9801980198019802,
+    "fp_accionables": 64,
+    "fp_total": 77
+   },
+   "gemelo_validacion_cruzada": {
+    "f1_macro": 0.7176371540858811,
+    "recall_ir": 0.8811881188118812,
+    "fp_accionables": 41,
+    "fp_total": 77
+   },
+   "historico_etiqueta_verdadera_a_gemelo": {
+    "f1_macro": 0.7608279749146623,
+    "recall_ir": 0.9603960396039604,
+    "fp_accionables": 37,
+    "fp_total": 77
+   },
+   "ventaja_f1_entrenar_en_gemelo": 0.09858953503826207,
+   "ic_ventaja_f1": [
+    -0.02710739693705178,
+    0.20379154157994187
+   ],
+   "salto_f1_sintetico_a_gemelo": 0.21910463127181867
+  },
+  "clase_mas_probable": {
+   "particion_sintetica": {
+    "f1_macro": 0.8905686357694877,
+    "recall_ir": 0.8497596153846154,
+    "fp_accionables": 37,
+    "fp_total": 2272
+   },
+   "historico_a_gemelo": {
+    "f1_macro": 0.6188095667946344,
+    "recall_ir": 0.7821782178217822,
+    "fp_accionables": 51,
+    "fp_total": 77
+   },
+   "gemelo_validacion_cruzada": {
+    "f1_macro": 0.8131766878569948,
+    "recall_ir": 0.8217821782178217,
+    "fp_accionables": 20,
+    "fp_total": 77
+   },
+   "historico_etiqueta_verdadera_a_gemelo": {
+    "f1_macro": 0.7190623966358864,
+    "recall_ir": 0.8118811881188119,
+    "fp_accionables": 36,
+    "fp_total": 77
+   },
+   "ventaja_f1_entrenar_en_gemelo": 0.19436712106236043,
+   "ic_ventaja_f1": [
+    0.07527787377783755,
+    0.3161591819155124
+   ],
+   "salto_f1_sintetico_a_gemelo": 0.27175906897485336
+  }
+ },
+ "gemelo_umbral_interno": {
+  "umbrales": [
+   0.17,
+   0.105,
+   0.145,
+   0.105,
+   0.105
+  ],
+  "f1_macro": 0.6474273693785889,
+  "recall_ir": 0.9108910891089109,
+  "fp_accionables": 48,
+  "fp_total": 77,
+  "ventaja_f1_frente_al_historico": 0.028379750330969844,
+  "ic_ventaja_f1": [
+   -0.10156458830067767,
+   0.13879388798802203
+  ]
+ }
+}

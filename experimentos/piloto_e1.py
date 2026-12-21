@@ -218,8 +218,9 @@ def main(salida, dir_clas, ruta_hist='resultados/historico/hallazgos.csv'):
                  accionables=sum(h['accionable'] for h in b['hallazgos'])) for b in r['manual'].barridos]
     pd.DataFrame(barr).to_csv(os.path.join(salida, 'barridos_manuales.csv'), index=False)
     json.dump(res, open(os.path.join(salida, 'resultados_e1.json'), 'w'), ensure_ascii=False, indent=1, default=float)
-    util = U.evaluar(U.hallazgos_gemelo(r), congelado)
-    util['sensibilidad'] = U.analisis_sensibilidad(r['tiempos'], pd.read_csv(ruta_hist), congelado)
+    gem = U.hallazgos_gemelo(r); hist = pd.read_csv(ruta_hist); util = U.evaluar(gem, congelado)
+    util['sensibilidad'] = U.analisis_sensibilidad(r['tiempos'], hist, congelado)
+    json.dump(U.comparacion_homogenea(gem, hist, congelado), open(os.path.join(salida, 'comparacion_homogenea.json'), 'w'), ensure_ascii=False, indent=1, default=float)
     json.dump(util, open(os.path.join(salida, 'utilidad_sintetico.json'), 'w'), ensure_ascii=False, indent=1, default=float)
     return r, res
 

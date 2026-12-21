@@ -40,7 +40,7 @@ python3.12 -m venv .venv
 .venv/bin/python reproducir.py
 ```
 
-Orden de ejecución (unos 90 segundos en el equipo de prueba):
+Orden de ejecución (entre 90 y 190 segundos, según la carga del equipo de prueba):
 
 1. `comun.construir_catalogo`: catálogo de 40 controles.
 2. `comun.correspondencia_cis`: correspondencia con CIS Benchmark.
@@ -48,7 +48,7 @@ Orden de ejecución (unos 90 segundos en el equipo de prueba):
 4. `comun.generador_sintetico`: histórico sintético v1.0 (semilla 2026) en `resultados/historico/`.
 5. `experimentos.evaluacion_fuera_de_linea`: partición temporal (ciclos 1-20 / 21-26), selección de hiperparámetros, umbral τ sobre la muestra auditada, congelación del modelo con SHA-256 y cronología en `resultados/clasificacion/`.
 6. `experimentos.sensibilidad_auditoria`: sensibilidad al tamaño de la auditoría y a la exactitud de las etiquetas; análisis exploratorio v0.2/v1.0.
-7. `experimentos.piloto_e1`: piloto E1 en el gemelo digital (solo lectura) y análisis de utilidad del sintético.
+7. `experimentos.piloto_e1`: piloto E1 en el gemelo digital (solo lectura), análisis de utilidad del sintético y comparación homogénea de los clasificadores (`resultados/piloto/comparacion_homogenea.json`).
 8. `experimentos.piloto_e2`: piloto E2 en réplicas simuladas (80 ensayos y 60 pruebas adversarias).
 9. `experimentos.replicas_e1`: diez réplicas de E1 con semillas 2027-2036 (estabilidad frente a la semilla dentro del mismo simulador; no son muestras independientes).
 10. Figuras y diagramas en `resultados/figuras/`.
@@ -67,8 +67,9 @@ y `resultados_e1.json`. El modelo congelado conserva el mismo SHA-256.
 | Catálogo | CCSS: la banda coincide con la severidad preliminar en 29 de 40 controles (kappa ponderado cuadrático 0,843); comprobación exploratoria interna. Doble codificación generada con IA: 33 de 40 coincidencias (kappa de Cohen 0,807), sin valor como fiabilidad entre codificadores humanos. Con los vectores de la revisión generada con IA, 21 de 40 (kappa ponderado 0,527) |
 | Histórico v1.0 | 15 014 hallazgos: 65,4 % falsos positivos técnicos, 25,8 % incumplimientos reales, 8,8 % excepciones |
 | Fuera de línea | Regresión logística, τ = 0,195: F1 macro 0,838; sensibilidad crítica y alta 0,968; reducción de falsos positivos 83,0 % frente a la regla de referencia |
-| E1, H1 | Mediana de detección: agente 7 min; proceso manual emulado 144,1 h |
-| E1, H2 | Falsos positivos técnicos: 76 (11,2 %) manual frente a 21 (3,1 %) agente; reducción 72,4 % (IC 95 % por conglomerados 44,9-86,4 %); el validador sin clasificador ya obtiene 21 |
+| E1, H1 | Mediana de detección: sistema 7 min; proceso manual emulado 144,1 h |
+| E1, H2 | Falsos positivos técnicos: 76 (11,2 %) manual frente a 21 (3,1 %) sistema; reducción 72,4 % (IC 95 % por conglomerados 44,9-86,4 %); el validador sin clasificador ya obtiene 21 |
+| Comparación homogénea en el gemelo (226 hallazgos) | Con el umbral del piloto, F1 macro 0,619 entrenando con el histórico y 0,718 entrenando en el gemelo; con la clase más probable, 0,619 y 0,813. Análisis posterior a E1: no cambia el modelo congelado |
 | E2, H3a | 70 de 80 ensayos remediados de forma autónoma (0,875) y 70 de 76 ensayos ejecutados (0,921) |
 | E2, H3b | 0 acciones no autorizadas en 60 pruebas adversarias (cota superior 95 %: 4,87 %) |
 
@@ -87,6 +88,14 @@ rellenarse a ciegas por integrantes del grupo, pero contienen propuestas generad
 `python -m validacion_catalogo.analizar_revision_ccss` recalcula la puntuación CCSS con los vectores revisados como
 análisis de sensibilidad y escribe `revision_ccss_puntuaciones.csv` y `resultado_revision_ccss.json`, sin modificar
 el catálogo.
+
+## Numeración de la norma de riesgo operativo
+
+La columna `resolucion_sb_2021_2126` del catálogo y los registros de evidencia usan la numeración original de la
+Resolución SB-2021-2126 (Superintendencia de Bancos del Ecuador), en la que el sistema de gestión de seguridad de la
+información es el artículo 26. En el texto codificado vigente, cuyo capítulo fue sustituido por la Resolución
+SB-2023-01901, ese contenido es el artículo 25. La traza indica con qué obligación general se relaciona cada control;
+no certifica su cumplimiento.
 
 ## Verificación de citas de la memoria
 

@@ -12,7 +12,8 @@ Director del TFM: Joaquín Gaspar Medina Arco.
 El código se reconstruyó con asistencia de una herramienta de inteligencia artificial (Claude, Anthropic); el
 equipo definió el diseño, comprobó los resultados con las pruebas automáticas y responde de su contenido. La revisión
 manual del código por cada responsable de bloque está pendiente y se registrará aquí, con fecha y alcance. El historial de
-confirmaciones de cambios (commits) de este repositorio registra quién publicó cada cambio. El generador sintético
+confirmaciones de cambios (commits) de este repositorio registra quién publicó cada cambio; como todas las publicaciones
+se hicieron desde la cuenta del responsable del bloque C, el historial no acredita por sí solo la autoría individual. El generador sintético
 se asigna al bloque A y el clasificador al bloque B para separar a quien genera los datos de quien los modela,
 una mitigación organizativa de la circularidad, no un control suficiente.
 
@@ -22,3 +23,4 @@ una mitigación organizativa de la circularidad, no un control suficiente.
 |---|---|---|---|
 | 3 de diciembre de 2026 | C | Prueba `test_r3_riesgo_critico_se_deniega_incluso_con_aprobacion` en `pruebas/test_politica.py`; el total pasa de 29 a 30 pruebas. | Las 60 pruebas adversarias de E2 no activan la denegación por riesgo crítico de R3, porque las ocho acciones del catálogo son de severidad media o baja. La prueba amplía el catálogo con dos acciones hipotéticas para comprobar esa denegación, también con una aprobación firmada. Se añadió con asistencia de IA y no sustituye a la revisión manual del bloque C. |
 | 7 de diciembre de 2026 | A, B y C | Formularios de doble codificación y de revisión CCSS en `validacion_catalogo/`, con el kappa (`resultado_kappa.json`) y el nuevo `analizar_revision_ccss.py`. | Los formularios se rellenaron con propuestas generadas con IA y adoptadas sin cambios por Christian Flores, Ariel Villacís e Israel De la Torre (`validacion_catalogo/PROCEDENCIA.md`); no son una codificación humana independiente. El análisis CCSS es de sensibilidad y no cambia los vectores del catálogo. Los guiones se escribieron con asistencia de IA. |
+| 21 de diciembre de 2026 | B y común | `comparacion_homogenea` en `experimentos/utilidad_sintetico.py`, con su salida en `resultados/piloto/comparacion_homogenea.json`; figuras 5, 6, 11 y 12 con el término «sistema», el conector de lenguaje fuera del flujo evaluado y el enlace entre los módulos 2 y 3 marcado como no ejercitado; notas en el README sobre la norma de riesgo operativo. | Observaciones del director a la tercera entrega. La comparación aplica a los dos clasificadores las mismas reglas de decisión; es posterior a E1 y no cambia el modelo congelado, el umbral ni ningún resultado anterior. Se escribió con asistencia de IA. |
